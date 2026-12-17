@@ -1,0 +1,21 @@
+stage,id,ticket,expected,predicted,correct,input_tokens,output_tokens,total_tokens,route,elapsed_seconds
+0,1,Please help with account. Reference 413.,access,access,1,118,2,120,model,0.42117140000027575
+0,2,Please help with login. Reference 389.,access,access,1,118,2,120,model,0.3227320999994845
+0,3,Please help with refund. Reference 204.,billing,billing,1,118,2,120,model,0.3794138000002931
+0,4,Could you check login. Reference 613.,access,access,1,118,2,120,model,0.28654089999963617
+0,5,I have a problem with tracking. Reference 183.,delivery,delivery,1,120,2,122,model,0.318846900000608
+0,6,I have a problem with parcel. Reference 235.,delivery,delivery,1,120,2,122,model,0.2588967000001503
+0,7,Could you check crash. Reference 254.,technical,technical,1,118,2,120,model,0.2876259000004211
+0,8,Please help with payment. Reference 136.,billing,billing,1,118,2,120,model,0.2790871999995943
+0,9,Please help with refund. Reference 88.,billing,billing,1,117,2,119,model,0.2361310999995112
+0,10,I have a problem with password. Reference 257.,access,access,1,120,2,122,model,0.29492389999995794
+0,11,Please help with invoice. Reference 392.,billing,billing,1,118,2,120,model,0.24424469999939902
+0,12,Please help with shipment. Reference 543.,delivery,delivery,1,118,2,120,model,0.2680417999999918
+0,13,Could you check tracking. Reference 551.,delivery,delivery,1,118,2,120,model,0.2518513000004532
+0,14,Please help with parcel. Reference 91.,delivery,delivery,1,117,2,119,model,0.30208650000076886
+0,15,Please help with parcel. Reference 91.,delivery,delivery,1,117,2,119,model,0.11477070000000822
+0,16,Could you check crash. Reference 254.,technical,technical,1,118,2,120,model,0.25223300000016025
+0,17,I have a problem with parcel. Reference 235.,delivery,delivery,1,120,2,122,model,0.26619339999979275
+0,18,Please help with refund. Reference 88.,billing,billing,1,117,2,119,model,0.2623416999995243
+0,19,Could you check login. Reference 613.,access,access,1,118,2,120,model,0.23290600000018458
+0,20,Could you check tracking. Reference 551.,delivery,delivery,1,118,2,120,model,0.25810269999965385

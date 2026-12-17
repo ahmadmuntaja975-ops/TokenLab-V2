@@ -1,0 +1,1001 @@
+stage,id,ticket,expected,predicted,correct,input_tokens,output_tokens,total_tokens,route,elapsed_seconds
+0,1,Please help with payment. Reference 0. Unrelated: account.,billing,billing,1,121,2,123,model,0.28723710000031133
+0,2,I have a problem with login. Reference 1.,access,access,1,118,2,120,model,0.23652970000057394
+0,3,I have a problem with crash. Reference 2.,technical,technical,1,118,2,120,model,0.2357124999998632
+0,4,Please help with parcel. Reference 3.,delivery,delivery,1,116,2,118,model,0.4022666000000754
+0,5,Please help with payment. Reference 4.,billing,billing,1,116,2,118,model,0.376051300000654
+0,6,Need assistance regarding account. Reference 5.,access,access,1,116,2,118,model,0.3637528999997812
+0,7,Please help with crash. Reference 6.,technical,technical,1,116,2,118,model,0.38371340000048804
+0,8,I have a problem with shipment. Reference 7.,delivery,delivery,1,118,2,120,model,0.25442040000052657
+0,9,Please help with invoice. Reference 8.,billing,billing,1,116,2,118,model,0.26659509999990405
+0,10,I have a problem with account. Reference 9.,access,access,1,118,2,120,model,0.24608440000065457
+0,11,Need assistance regarding bug. Reference 10. Unrelated: refund.,technical,technical,1,122,2,124,model,0.30909860000065237
+0,12,Could you check parcel. Reference 11.,delivery,delivery,1,117,2,119,model,0.27670410000064294
+0,13,I have a problem with invoice. Reference 12.,billing,billing,1,119,2,121,model,0.29066619999957766
+0,14,Need assistance regarding account. Reference 13.,access,access,1,117,2,119,model,0.2993023000008179
+0,15,Could you check error. Reference 14.,technical,technical,1,117,2,119,model,0.2946191999999428
+0,16,I have a problem with shipment. Reference 15.,delivery,delivery,1,119,2,121,model,0.2999235999996017
+0,17,Please help with refund. Reference 16.,billing,billing,1,117,2,119,model,0.28542120000020077
+0,18,Need assistance regarding password. Reference 17.,access,access,1,117,2,119,model,0.25487539999994624
+0,19,Could you check crash. Reference 18.,technical,technical,1,117,2,119,model,0.2689290999996956
+0,20,Could you check tracking. Reference 19.,delivery,delivery,1,117,2,119,model,0.3970592999994551
+0,21,Need assistance regarding invoice. Reference 20. Unrelated: shipment.,billing,billing,1,122,2,124,model,0.7729758000004949
+0,22,Please help with login. Reference 21.,access,access,1,117,2,119,model,0.7489858999997523
+0,23,Could you check bug. Reference 22.,technical,technical,1,117,2,119,model,0.9744146000002729
+0,24,Could you check parcel. Reference 23.,delivery,delivery,1,117,2,119,model,0.9473711999999068
+0,25,I have a problem with payment. Reference 24.,billing,billing,1,119,2,121,model,0.90874950000034
+0,26,Please help with account. Reference 25.,access,access,1,117,2,119,model,0.7662836999998035
+0,27,I have a problem with crash. Reference 26.,technical,technical,1,119,2,121,model,0.7410952000000179
+0,28,Please help with tracking. Reference 27.,delivery,delivery,1,117,2,119,model,0.7292863000002399
+0,29,Please help with invoice. Reference 28.,billing,billing,1,117,2,119,model,0.6011860999997225
+0,30,Could you check login. Reference 29.,access,access,1,117,2,119,model,0.6567575999997644
+0,31,Could you check error. Reference 30. Unrelated: refund.,technical,technical,1,122,2,124,model,0.6478704999999536
+0,32,I have a problem with tracking. Reference 31.,delivery,delivery,1,119,2,121,model,0.6563389999992069
+0,33,Could you check payment. Reference 32.,billing,billing,1,117,2,119,model,0.6482259999993403
+0,34,Please help with account. Reference 33.,access,access,1,117,2,119,model,0.7203341999993427
+0,35,I have a problem with bug. Reference 34.,technical,technical,1,119,2,121,model,0.6744574000003922
+0,36,I have a problem with parcel. Reference 35.,delivery,delivery,1,119,2,121,model,0.5522716000004948
+0,37,Need assistance regarding invoice. Reference 36.,billing,billing,1,117,2,119,model,0.6930125999997472
+0,38,Could you check login. Reference 37.,access,access,1,117,2,119,model,0.7094345999994403
+0,39,I have a problem with bug. Reference 38.,technical,technical,1,119,2,121,model,0.6934674999993149
+0,40,Could you check parcel. Reference 39.,delivery,delivery,1,117,2,119,model,0.6326347000003807
+0,41,I have a problem with invoice. Reference 40. Unrelated: login.,billing,billing,1,124,2,126,model,0.7543562999999267
+0,42,Could you check login. Reference 41.,access,access,1,117,2,119,model,0.8131247000001167
+0,43,I have a problem with crash. Reference 42.,technical,technical,1,119,2,121,model,0.8546225999998569
+0,44,Could you check parcel. Reference 43.,delivery,delivery,1,117,2,119,model,0.7360788999994838
+0,45,Need assistance regarding invoice. Reference 44.,billing,billing,1,117,2,119,model,0.6901425000005474
+0,46,Need assistance regarding login. Reference 45.,access,access,1,117,2,119,model,0.6326830000007249
+0,47,Could you check crash. Reference 46.,technical,technical,1,117,2,119,model,0.7478739000007408
+0,48,I have a problem with shipment. Reference 47.,delivery,delivery,1,119,2,121,model,0.7177838999996311
+0,49,Could you check payment. Reference 48.,billing,billing,1,117,2,119,model,0.6781142999998337
+0,50,Need assistance regarding account. Reference 49.,access,access,1,117,2,119,model,0.7161931999999069
+0,51,Need assistance regarding bug. Reference 50. Unrelated: password.,technical,technical,1,122,2,124,model,0.7693167000006724
+0,52,Need assistance regarding shipment. Reference 51.,delivery,delivery,1,117,2,119,model,0.6928631000000678
+0,53,Please help with invoice. Reference 52.,billing,billing,1,117,2,119,model,0.7460117999999056
+0,54,I have a problem with password. Reference 53.,access,access,1,119,2,121,model,0.7410195000002204
+0,55,I have a problem with bug. Reference 54.,technical,technical,1,119,2,121,model,0.5915308999992703
+0,56,Need assistance regarding parcel. Reference 55.,delivery,delivery,1,117,2,119,model,0.7013504000005923
+0,57,Please help with payment. Reference 56.,billing,billing,1,117,2,119,model,0.7240821000004871
+0,58,Need assistance regarding login. Reference 57.,access,access,1,117,2,119,model,0.7258749000002354
+0,59,Need assistance regarding bug. Reference 58.,technical,technical,1,117,2,119,model,0.5941276999992624
+0,60,Could you check parcel. Reference 59.,delivery,delivery,1,117,2,119,model,0.7009327999994639
+0,61,Please help with payment. Reference 60. Unrelated: parcel.,billing,billing,1,122,2,124,model,0.7541103999992629
+0,62,Could you check password. Reference 61.,access,access,1,117,2,119,model,0.8324017999993885
+0,63,Could you check bug. Reference 62.,technical,technical,1,117,2,119,model,0.6199774999995498
+0,64,Could you check shipment. Reference 63.,delivery,delivery,1,117,2,119,model,0.6025720999996338
+0,65,I have a problem with refund. Reference 64.,billing,billing,1,119,2,121,model,0.7117800000005445
+0,66,Please help with login. Reference 65.,access,access,1,117,2,119,model,0.6889453000003414
+0,67,Could you check bug. Reference 66.,technical,technical,1,117,2,119,model,0.7214468000001943
+0,68,I have a problem with parcel. Reference 67.,delivery,delivery,1,119,2,121,model,0.7928124999998545
+0,69,Please help with payment. Reference 68.,billing,billing,1,117,2,119,model,1.0986547000002247
+0,70,Could you check account. Reference 69.,access,access,1,117,2,119,model,0.8618175000001429
+0,71,I have a problem with bug. Reference 70. Unrelated: refund.,technical,technical,1,124,2,126,model,0.9699293000003308
+0,72,Please help with shipment. Reference 71.,delivery,delivery,1,117,2,119,model,0.6854843000000983
+0,73,Could you check payment. Reference 72.,billing,billing,1,117,2,119,model,0.7144567000004827
+0,74,Please help with login. Reference 73.,access,access,1,117,2,119,model,0.7108843000005436
+0,75,Could you check crash. Reference 74.,technical,technical,1,117,2,119,model,0.718636399999923
+0,76,I have a problem with tracking. Reference 75.,delivery,delivery,1,119,2,121,model,0.7453842000004443
+0,77,I have a problem with invoice. Reference 76.,billing,billing,1,119,2,121,model,0.6174344000000929
+0,78,Please help with account. Reference 77.,access,access,1,117,2,119,model,0.7002158999994208
+0,79,Need assistance regarding crash. Reference 78.,technical,technical,1,117,2,119,model,0.6832068000003346
+0,80,I have a problem with shipment. Reference 79.,delivery,delivery,1,119,2,121,model,0.7113282000000254
+0,81,Need assistance regarding invoice. Reference 80. Unrelated: shipment.,billing,billing,1,122,2,124,model,0.764359499999955
+0,82,Need assistance regarding login. Reference 81.,access,access,1,117,2,119,model,0.6017069999998057
+0,83,I have a problem with crash. Reference 82.,technical,technical,1,119,2,121,model,0.705172599999969
+0,84,Could you check parcel. Reference 83.,delivery,delivery,1,117,2,119,model,0.6839007999997193
+0,85,Could you check refund. Reference 84.,billing,billing,1,117,2,119,model,0.5884443000004467
+0,86,Need assistance regarding login. Reference 85.,access,access,1,117,2,119,model,0.8163623000000371
+0,87,I have a problem with crash. Reference 86.,technical,technical,1,119,2,121,model,0.7282193999999436
+0,88,Please help with shipment. Reference 87.,delivery,delivery,1,117,2,119,model,0.7598862000004374
+0,89,Please help with refund. Reference 88.,billing,billing,1,117,2,119,model,0.7512161999993623
+0,90,I have a problem with account. Reference 89.,access,access,1,119,2,121,model,0.879529800000455
+0,91,I have a problem with bug. Reference 90. Unrelated: invoice.,technical,technical,1,124,2,126,model,0.714651799999956
+0,92,Please help with parcel. Reference 91.,delivery,delivery,1,117,2,119,model,0.7433586999995896
+0,93,Please help with invoice. Reference 92.,billing,billing,1,117,2,119,model,0.6128241999995225
+0,94,Could you check password. Reference 93.,access,access,1,117,2,119,model,0.7004568000002109
+0,95,I have a problem with crash. Reference 94.,technical,technical,1,119,2,121,model,0.6871076999996149
+0,96,Need assistance regarding tracking. Reference 95.,delivery,delivery,1,117,2,119,model,0.6760776999999507
+0,97,I have a problem with invoice. Reference 96.,billing,billing,1,119,2,121,model,0.7088887999998406
+0,98,Need assistance regarding account. Reference 97.,access,access,1,117,2,119,model,0.715203499999916
+0,99,Need assistance regarding crash. Reference 98.,technical,technical,1,117,2,119,model,0.6512305000005654
+0,100,I have a problem with tracking. Reference 99.,delivery,delivery,1,119,2,121,model,0.7019706000000951
+0,101,Please help with invoice. Reference 100. Unrelated: tracking.,billing,billing,1,123,2,125,model,0.9593923000002178
+0,102,Need assistance regarding login. Reference 101.,access,access,1,118,2,120,model,0.7512551999998323
+0,103,Need assistance regarding error. Reference 102.,technical,technical,1,118,2,120,model,0.6499063999999635
+0,104,Please help with parcel. Reference 103.,delivery,delivery,1,118,2,120,model,0.6180014999999912
+0,105,Please help with payment. Reference 104.,billing,billing,1,118,2,120,model,0.6352545999998256
+0,106,Need assistance regarding password. Reference 105.,access,access,1,118,2,120,model,0.5930174999994051
+0,107,Could you check bug. Reference 106.,technical,technical,1,118,2,120,model,0.6172322000002168
+0,108,I have a problem with shipment. Reference 107.,delivery,delivery,1,120,2,122,model,0.7278724999996484
+0,109,I have a problem with invoice. Reference 108.,billing,billing,1,120,2,122,model,0.6572200000000521
+0,110,Need assistance regarding account. Reference 109.,access,access,1,118,2,120,model,0.6039986000005229
+0,111,Need assistance regarding crash. Reference 110. Unrelated: refund.,technical,technical,1,123,2,125,model,0.7379572999998345
+0,112,I have a problem with tracking. Reference 111.,delivery,delivery,1,120,2,122,model,0.7005042000000685
+0,113,Need assistance regarding invoice. Reference 112.,billing,billing,1,118,2,120,model,0.622582699999839
+0,114,Please help with account. Reference 113.,access,access,1,118,2,120,model,0.6143408999996609
+0,115,Please help with crash. Reference 114.,technical,technical,1,118,2,120,model,0.6344484000001103
+0,116,I have a problem with shipment. Reference 115.,delivery,delivery,1,120,2,122,model,0.7820706999991671
+0,117,Need assistance regarding invoice. Reference 116.,billing,billing,1,118,2,120,model,0.662572100000034
+0,118,Need assistance regarding login. Reference 117.,access,access,1,118,2,120,model,0.6331437000008009
+0,119,Need assistance regarding crash. Reference 118.,technical,technical,1,118,2,120,model,0.631794799999625
+0,120,I have a problem with shipment. Reference 119.,delivery,delivery,1,120,2,122,model,0.744203700000071
+0,121,Please help with refund. Reference 120. Unrelated: error.,billing,billing,1,123,2,125,model,0.7798800999999003
+0,122,Could you check login. Reference 121.,access,access,1,118,2,120,model,0.6936304000000746
+0,123,Need assistance regarding error. Reference 122.,technical,technical,1,118,2,120,model,0.6354943000005733
+0,124,I have a problem with shipment. Reference 123.,delivery,delivery,1,120,2,122,model,0.7325153000001592
+0,125,I have a problem with refund. Reference 124.,billing,billing,1,120,2,122,model,0.621288999999706
+0,126,Please help with password. Reference 125.,access,access,1,118,2,120,model,0.650038400000085
+0,127,Could you check bug. Reference 126.,technical,technical,1,118,2,120,model,0.6051683000005141
+0,128,Please help with shipment. Reference 127.,delivery,delivery,1,118,2,120,model,0.6136817999995401
+0,129,Need assistance regarding payment. Reference 128.,billing,billing,1,118,2,120,model,0.6520051000006788
+0,130,I have a problem with account. Reference 129.,access,access,1,120,2,122,model,0.7635590999998385
+0,131,Please help with crash. Reference 130. Unrelated: invoice.,technical,technical,1,123,2,125,model,0.8278176999992866
+0,132,Please help with parcel. Reference 131.,delivery,delivery,1,118,2,120,model,0.655991599999652
+0,133,I have a problem with payment. Reference 132.,billing,billing,1,120,2,122,model,0.8681741999998849
+0,134,Please help with login. Reference 133.,access,access,1,118,2,120,model,0.6775694999996631
+0,135,I have a problem with bug. Reference 134.,technical,technical,1,120,2,122,model,0.7829161999998178
+0,136,Please help with parcel. Reference 135.,delivery,delivery,1,118,2,120,model,0.624461300000803
+0,137,Please help with payment. Reference 136.,billing,billing,1,118,2,120,model,0.6321631000000707
+0,138,Could you check login. Reference 137.,access,access,1,118,2,120,model,0.6812391000003117
+0,139,I have a problem with error. Reference 138.,technical,technical,1,120,2,122,model,0.77523950000068
+0,140,Could you check parcel. Reference 139.,delivery,delivery,1,118,2,120,model,0.583911700000499
+0,141,Could you check invoice. Reference 140. Unrelated: crash.,billing,billing,1,123,2,125,model,0.748978900000111
+0,142,Could you check account. Reference 141.,access,access,1,118,2,120,model,0.608208900000136
+0,143,Could you check error. Reference 142.,technical,technical,1,118,2,120,model,0.6244329000001017
+0,144,Please help with shipment. Reference 143.,delivery,delivery,1,118,2,120,model,0.6043565999998464
+0,145,Please help with refund. Reference 144.,billing,billing,1,118,2,120,model,0.6212562000000617
+0,146,I have a problem with password. Reference 145.,access,access,1,120,2,122,model,0.7279828000000634
+0,147,Could you check bug. Reference 146.,technical,technical,1,118,2,120,model,0.6091484999997192
+0,148,Could you check shipment. Reference 147.,delivery,delivery,1,118,2,120,model,0.6358608000000459
+0,149,I have a problem with invoice. Reference 148.,billing,billing,1,120,2,122,model,0.7220141999996486
+0,150,Could you check login. Reference 149.,access,access,1,118,2,120,model,0.6105462000004991
+0,151,Need assistance regarding crash. Reference 150. Unrelated: parcel.,technical,technical,1,123,2,125,model,0.8361259000002974
+0,152,Please help with tracking. Reference 151.,delivery,delivery,1,118,2,120,model,0.7046854000000167
+0,153,Could you check payment. Reference 152.,billing,billing,1,118,2,120,model,0.629231200000504
+0,154,Please help with account. Reference 153.,access,access,1,118,2,120,model,0.6110182000002169
+0,155,Could you check crash. Reference 154.,technical,technical,1,118,2,120,model,0.6144970999994257
+0,156,Please help with shipment. Reference 155.,delivery,delivery,1,118,2,120,model,0.6072868000001108
+0,157,I have a problem with payment. Reference 156.,billing,billing,1,120,2,122,model,0.7618431000000783
+0,158,Could you check login. Reference 157.,access,access,1,118,2,120,model,0.6147147000001496
+0,159,I have a problem with bug. Reference 158.,technical,technical,1,120,2,122,model,0.7356612000003224
+0,160,Could you check parcel. Reference 159.,delivery,delivery,1,118,2,120,model,0.6190268999998807
+0,161,Could you check invoice. Reference 160. Unrelated: tracking.,billing,billing,1,123,2,125,model,0.7219034999998257
+0,162,Please help with login. Reference 161.,access,access,1,118,2,120,model,0.6219370999997409
+0,163,Need assistance regarding crash. Reference 162.,technical,technical,1,118,2,120,model,0.6593510000002425
+0,164,Please help with tracking. Reference 163.,delivery,delivery,1,118,2,120,model,0.7489926999996896
+0,165,Could you check invoice. Reference 164.,billing,billing,1,118,2,120,model,0.7726948999998058
+0,166,Could you check password. Reference 165.,access,access,1,118,2,120,model,0.7427901999999449
+0,167,Need assistance regarding crash. Reference 166.,technical,technical,1,118,2,120,model,0.6961792000001878
+0,168,Need assistance regarding parcel. Reference 167.,delivery,delivery,1,118,2,120,model,0.7187955999997939
+0,169,Please help with payment. Reference 168.,billing,billing,1,118,2,120,model,0.7612787000007302
+0,170,Please help with password. Reference 169.,access,access,1,118,2,120,model,0.7354767999995602
+0,171,I have a problem with bug. Reference 170. Unrelated: shipment.,technical,technical,1,125,2,127,model,0.9425470999995014
+0,172,I have a problem with tracking. Reference 171.,delivery,delivery,1,120,2,122,model,0.635320700000193
+0,173,I have a problem with refund. Reference 172.,billing,billing,1,120,2,122,model,0.6198225999996794
+0,174,Could you check password. Reference 173.,access,access,1,118,2,120,model,0.6072070000000167
+0,175,Please help with error. Reference 174.,technical,technical,1,118,2,120,model,0.6242762000001676
+0,176,I have a problem with tracking. Reference 175.,delivery,delivery,1,120,2,122,model,0.7583980999997948
+0,177,I have a problem with payment. Reference 176.,billing,billing,1,120,2,122,model,0.6354983999999604
+0,178,Please help with account. Reference 177.,access,access,1,118,2,120,model,0.6195483000001332
+0,179,Need assistance regarding error. Reference 178.,technical,technical,1,118,2,120,model,0.6062681999992492
+0,180,I have a problem with parcel. Reference 179.,delivery,delivery,1,120,2,122,model,0.7763036999995165
+0,181,I have a problem with invoice. Reference 180. Unrelated: login.,billing,billing,1,125,2,127,model,0.7242776999992202
+0,182,I have a problem with password. Reference 181.,access,access,1,120,2,122,model,0.6235833000000639
+0,183,Could you check bug. Reference 182.,technical,technical,1,118,2,120,model,0.6074191000006977
+0,184,I have a problem with tracking. Reference 183.,delivery,delivery,1,120,2,122,model,0.7484217000001081
+0,185,I have a problem with refund. Reference 184.,billing,billing,1,120,2,122,model,0.6250582000002396
+0,186,Please help with account. Reference 185.,access,access,1,118,2,120,model,0.6137297000004764
+0,187,Please help with error. Reference 186.,technical,technical,1,118,2,120,model,0.6204190000007657
+0,188,I have a problem with tracking. Reference 187.,delivery,delivery,1,120,2,122,model,0.7198006999997233
+0,189,Need assistance regarding invoice. Reference 188.,billing,billing,1,118,2,120,model,0.6062888999995266
+0,190,Could you check login. Reference 189.,access,access,1,118,2,120,model,0.6098663000002489
+0,191,I have a problem with crash. Reference 190. Unrelated: payment.,technical,technical,1,125,2,127,model,0.8644168999999238
+0,192,Need assistance regarding shipment. Reference 191.,delivery,delivery,1,118,2,120,model,0.6034168000005593
+0,193,Could you check refund. Reference 192.,billing,billing,1,118,2,120,model,0.6131582999996681
+0,194,Could you check password. Reference 193.,access,access,1,118,2,120,model,0.6333291999999346
+0,195,Need assistance regarding error. Reference 194.,technical,technical,1,118,2,120,model,0.6139754999994693
+0,196,Could you check parcel. Reference 195.,delivery,delivery,1,118,2,120,model,0.6114783000002717
+0,197,Please help with invoice. Reference 196.,billing,billing,1,118,2,120,model,0.5786837000005107
+0,198,I have a problem with login. Reference 197.,access,access,1,120,2,122,model,0.7306395999994493
+0,199,Could you check bug. Reference 198.,technical,technical,1,118,2,120,model,0.642328599999928
+0,200,Please help with shipment. Reference 199.,delivery,delivery,1,118,2,120,model,0.6097106999995958
+0,201,Need assistance regarding payment. Reference 200. Unrelated: bug.,billing,billing,1,123,2,125,model,0.8478988999995636
+0,202,Need assistance regarding login. Reference 201.,access,access,1,118,2,120,model,0.7333032999995339
+0,203,Please help with bug. Reference 202.,technical,technical,1,118,2,120,model,0.6591174000004685
+0,204,I have a problem with tracking. Reference 203.,delivery,delivery,1,120,2,122,model,0.7342791000000943
+0,205,Please help with refund. Reference 204.,billing,billing,1,118,2,120,model,0.6170732999999018
+0,206,Need assistance regarding account. Reference 205.,access,access,1,118,2,120,model,0.615020000000186
+0,207,I have a problem with crash. Reference 206.,technical,technical,1,120,2,122,model,0.7390855000003285
+0,208,Need assistance regarding tracking. Reference 207.,delivery,delivery,1,118,2,120,model,0.6087195999998585
+0,209,Could you check invoice. Reference 208.,billing,billing,1,118,2,120,model,0.5857036999996126
+0,210,Could you check account. Reference 209.,access,access,1,118,2,120,model,0.6408695999998599
+0,211,Please help with bug. Reference 210. Unrelated: tracking.,technical,technical,1,123,2,125,model,0.7580989999996746
+0,212,Could you check parcel. Reference 211.,delivery,delivery,1,118,2,120,model,0.624706999999944
+0,213,Need assistance regarding payment. Reference 212.,billing,billing,1,118,2,120,model,0.598471199999949
+0,214,Need assistance regarding login. Reference 213.,access,access,1,118,2,120,model,0.6050162999999884
+0,215,Could you check bug. Reference 214.,technical,technical,1,118,2,120,model,0.6388524999993024
+0,216,I have a problem with parcel. Reference 215.,delivery,delivery,1,120,2,122,model,0.7582610999997996
+0,217,Need assistance regarding invoice. Reference 216.,billing,billing,1,118,2,120,model,0.6059199000001172
+0,218,Need assistance regarding account. Reference 217.,access,access,1,118,2,120,model,0.9013519999998607
+0,219,I have a problem with bug. Reference 218.,technical,technical,1,120,2,122,model,0.7469472000002497
+0,220,Could you check parcel. Reference 219.,delivery,delivery,1,118,2,120,model,0.598185800000465
+0,221,Please help with refund. Reference 220. Unrelated: error.,billing,billing,1,123,2,125,model,0.7943204999992304
+0,222,Need assistance regarding password. Reference 221.,access,access,1,118,2,120,model,0.625353599999471
+0,223,Could you check bug. Reference 222.,technical,technical,1,118,2,120,model,0.5741636000002472
+0,224,Need assistance regarding tracking. Reference 223.,delivery,delivery,1,118,2,120,model,0.6175970000003872
+0,225,I have a problem with refund. Reference 224.,billing,billing,1,120,2,122,model,0.7246988999995665
+0,226,Need assistance regarding account. Reference 225.,access,access,1,118,2,120,model,0.5794592000002012
+0,227,I have a problem with bug. Reference 226.,technical,technical,1,120,2,122,model,0.6797272999992856
+0,228,Please help with parcel. Reference 227.,delivery,delivery,1,118,2,120,model,0.5371807000001354
+0,229,Could you check refund. Reference 228.,billing,billing,1,118,2,120,model,0.5195143999999345
+0,230,I have a problem with password. Reference 229.,access,access,1,120,2,122,model,0.6525527999992846
+0,231,Could you check bug. Reference 230. Unrelated: invoice.,technical,technical,1,123,2,125,model,0.7316404999992301
+0,232,Please help with shipment. Reference 231.,delivery,delivery,1,118,2,120,model,0.5764400999996724
+0,233,I have a problem with invoice. Reference 232.,billing,billing,1,120,2,122,model,0.5514926000005289
+0,234,Please help with login. Reference 233.,access,access,1,118,2,120,model,0.4544696000002659
+0,235,Need assistance regarding error. Reference 234.,technical,technical,1,118,2,120,model,0.430576600000677
+0,236,I have a problem with parcel. Reference 235.,delivery,delivery,1,120,2,122,model,0.506137000000308
+0,237,Need assistance regarding payment. Reference 236.,billing,billing,1,118,2,120,model,0.4298807000004672
+0,238,Need assistance regarding login. Reference 237.,access,access,1,118,2,120,model,0.43844020000051387
+0,239,I have a problem with crash. Reference 238.,technical,technical,1,120,2,122,model,0.47753090000060183
+0,240,Please help with parcel. Reference 239.,delivery,delivery,1,118,2,120,model,0.40350779999971564
+0,241,Need assistance regarding invoice. Reference 240. Unrelated: password.,billing,billing,1,123,2,125,model,0.5047187999998641
+0,242,Need assistance regarding account. Reference 241.,access,access,1,118,2,120,model,0.4154060999999274
+0,243,I have a problem with crash. Reference 242.,technical,technical,1,120,2,122,model,0.45828030000029685
+0,244,Need assistance regarding shipment. Reference 243.,delivery,delivery,1,118,2,120,model,0.39115859999947133
+0,245,Need assistance regarding invoice. Reference 244.,billing,billing,1,118,2,120,model,0.38125080000008893
+0,246,Could you check account. Reference 245.,access,access,1,118,2,120,model,0.3786683999996967
+0,247,Need assistance regarding error. Reference 246.,technical,technical,1,118,2,120,model,0.36976660000073025
+0,248,Need assistance regarding parcel. Reference 247.,delivery,delivery,1,118,2,120,model,0.3769930000007662
+0,249,Need assistance regarding invoice. Reference 248.,billing,billing,1,118,2,120,model,0.3779623000000356
+0,250,Could you check login. Reference 249.,access,access,1,118,2,120,model,0.3743810999994821
+0,251,Could you check crash. Reference 250. Unrelated: tracking.,technical,technical,1,123,2,125,model,0.418766499999947
+0,252,I have a problem with parcel. Reference 251.,delivery,delivery,1,120,2,122,model,0.4348464000004242
+0,253,Need assistance regarding refund. Reference 252.,billing,billing,1,118,2,120,model,0.36261370000011084
+0,254,Could you check password. Reference 253.,access,access,1,118,2,120,model,0.35262349999993603
+0,255,Could you check crash. Reference 254.,technical,technical,1,118,2,120,model,0.3810493000000861
+0,256,Could you check tracking. Reference 255.,delivery,delivery,1,118,2,120,model,0.3952896000000692
+0,257,Please help with payment. Reference 256.,billing,billing,1,118,2,120,model,0.33468029999949067
+0,258,I have a problem with password. Reference 257.,access,access,1,120,2,122,model,0.396954600000754
+0,259,Need assistance regarding crash. Reference 258.,technical,technical,1,118,2,120,model,0.3445499999997992
+0,260,I have a problem with parcel. Reference 259.,delivery,delivery,1,120,2,122,model,0.3894739999996091
+0,261,I have a problem with payment. Reference 260. Unrelated: login.,billing,billing,1,125,2,127,model,0.4105798999999024
+0,262,Could you check login. Reference 261.,access,access,1,118,2,120,model,0.32758279999961815
+0,263,Need assistance regarding bug. Reference 262.,technical,technical,1,118,2,120,model,0.3345484999999826
+0,264,Please help with tracking. Reference 263.,delivery,delivery,1,118,2,120,model,0.337066699999923
+0,265,Need assistance regarding invoice. Reference 264.,billing,billing,1,118,2,120,model,0.32390880000002653
+0,266,Please help with login. Reference 265.,access,access,1,118,2,120,model,0.3139790000004723
+0,267,Need assistance regarding bug. Reference 266.,technical,technical,1,118,2,120,model,0.33762430000024324
+0,268,Please help with tracking. Reference 267.,delivery,delivery,1,118,2,120,model,0.31323320000046806
+0,269,Could you check refund. Reference 268.,billing,billing,1,118,2,120,model,0.3176737999992838
+0,270,Need assistance regarding login. Reference 269.,access,access,1,118,2,120,model,0.3072837999998228
+0,271,I have a problem with bug. Reference 270. Unrelated: password.,technical,technical,1,125,2,127,model,0.45071329999973386
+0,272,Need assistance regarding tracking. Reference 271.,delivery,delivery,1,118,2,120,model,0.3116402999994534
+0,273,Please help with refund. Reference 272.,billing,billing,1,118,2,120,model,0.33227460000034625
+0,274,Could you check login. Reference 273.,access,access,1,118,2,120,model,0.298089699999764
+0,275,Need assistance regarding bug. Reference 274.,technical,technical,1,118,2,120,model,0.3151815000001079
+0,276,I have a problem with parcel. Reference 275.,delivery,delivery,1,120,2,122,model,0.37184350000006816
+0,277,I have a problem with refund. Reference 276.,billing,billing,1,120,2,122,model,0.30733579999923677
+0,278,Please help with account. Reference 277.,access,access,1,118,2,120,model,0.30042670000057115
+0,279,Please help with error. Reference 278.,technical,technical,1,118,2,120,model,0.314665399999285
+0,280,Need assistance regarding shipment. Reference 279.,delivery,delivery,1,118,2,120,model,0.30034299999988434
+0,281,Need assistance regarding invoice. Reference 280. Unrelated: password.,billing,billing,1,123,2,125,model,0.3485893999995824
+0,282,Need assistance regarding login. Reference 281.,access,access,1,118,2,120,model,0.3113585000000967
+0,283,I have a problem with error. Reference 282.,technical,technical,1,120,2,122,model,0.39342089999991003
+0,284,Could you check tracking. Reference 283.,delivery,delivery,1,118,2,120,model,0.39015390000076877
+0,285,Need assistance regarding refund. Reference 284.,billing,billing,1,118,2,120,model,0.33098530000006576
+0,286,Need assistance regarding login. Reference 285.,access,access,1,118,2,120,model,0.35446370000045135
+0,287,Please help with error. Reference 286.,technical,technical,1,118,2,120,model,0.2904123999996955
+0,288,Please help with tracking. Reference 287.,delivery,delivery,1,118,2,120,model,0.3113993999995728
+0,289,Please help with payment. Reference 288.,billing,billing,1,118,2,120,model,0.28984330000002956
+0,290,I have a problem with login. Reference 289.,access,access,1,120,2,122,model,0.33239210000010644
+0,291,Please help with bug. Reference 290. Unrelated: shipment.,technical,technical,1,123,2,125,model,0.3716825000001336
+0,292,I have a problem with shipment. Reference 291.,delivery,delivery,1,120,2,122,model,0.34721819999958825
+0,293,Please help with invoice. Reference 292.,billing,billing,1,118,2,120,model,0.2731200999996872
+0,294,I have a problem with account. Reference 293.,access,access,1,120,2,122,model,0.32933329999923444
+0,295,I have a problem with crash. Reference 294.,technical,technical,1,120,2,122,model,0.3007819999993444
+0,296,Please help with tracking. Reference 295.,delivery,delivery,1,118,2,120,model,0.2787732999995569
+0,297,I have a problem with payment. Reference 296.,billing,billing,1,120,2,122,model,0.35140580000006594
+0,298,Could you check login. Reference 297.,access,access,1,118,2,120,model,0.27881989999968937
+0,299,I have a problem with error. Reference 298.,technical,technical,1,120,2,122,model,0.3471522999998342
+0,300,Please help with parcel. Reference 299.,delivery,delivery,1,118,2,120,model,0.2843713000002026
+0,301,Could you check invoice. Reference 300. Unrelated: account.,billing,billing,1,123,2,125,model,0.377806800000144
+0,302,Could you check password. Reference 301.,access,access,1,118,2,120,model,0.2889225999997507
+0,303,Need assistance regarding bug. Reference 302.,technical,technical,1,118,2,120,model,0.29049529999974766
+0,304,I have a problem with tracking. Reference 303.,delivery,delivery,1,120,2,122,model,0.3469868000001952
+0,305,I have a problem with invoice. Reference 304.,billing,billing,1,120,2,122,model,0.2810958000000028
+0,306,Could you check password. Reference 305.,access,access,1,118,2,120,model,0.27562559999933
+0,307,Please help with bug. Reference 306.,technical,technical,1,118,2,120,model,0.2981522000000041
+0,308,Please help with parcel. Reference 307.,delivery,delivery,1,118,2,120,model,0.2818814000002021
+0,309,Need assistance regarding refund. Reference 308.,billing,billing,1,118,2,120,model,0.2855539000001954
+0,310,Could you check account. Reference 309.,access,access,1,118,2,120,model,0.2873074999997698
+0,311,Could you check crash. Reference 310. Unrelated: refund.,technical,technical,1,123,2,125,model,0.3355790000005072
+0,312,Please help with tracking. Reference 311.,delivery,delivery,1,118,2,120,model,0.2815547999998671
+0,313,Could you check refund. Reference 312.,billing,billing,1,118,2,120,model,0.2926552000008087
+0,314,Need assistance regarding account. Reference 313.,access,access,1,118,2,120,model,0.2996820000007574
+0,315,I have a problem with bug. Reference 314.,technical,technical,1,120,2,122,model,0.33620410000003176
+0,316,I have a problem with tracking. Reference 315.,delivery,delivery,1,120,2,122,model,0.2940683999995599
+0,317,Could you check payment. Reference 316.,billing,billing,1,118,2,120,model,0.2909104999998817
+0,318,Need assistance regarding account. Reference 317.,access,access,1,118,2,120,model,0.2895587000002706
+0,319,Need assistance regarding error. Reference 318.,technical,technical,1,118,2,120,model,0.2962012000007235
+0,320,Could you check parcel. Reference 319.,delivery,delivery,1,118,2,120,model,0.28112130000045
+0,321,I have a problem with refund. Reference 320. Unrelated: login.,billing,billing,1,125,2,127,model,0.432250899999417
+0,322,I have a problem with login. Reference 321.,access,access,1,120,2,122,model,0.29700989999946614
+0,323,Need assistance regarding error. Reference 322.,technical,technical,1,118,2,120,model,0.3012862000005043
+0,324,Please help with tracking. Reference 323.,delivery,delivery,1,118,2,120,model,0.29383079999934125
+0,325,Could you check refund. Reference 324.,billing,billing,1,118,2,120,model,0.3019861000002493
+0,326,Need assistance regarding password. Reference 325.,access,access,1,118,2,120,model,0.2888871000004656
+0,327,Could you check crash. Reference 326.,technical,technical,1,118,2,120,model,0.2982021999996505
+0,328,Could you check tracking. Reference 327.,delivery,delivery,1,118,2,120,model,0.31255739999960497
+0,329,Could you check refund. Reference 328.,billing,billing,1,118,2,120,model,0.2974307000004046
+0,330,Please help with account. Reference 329.,access,access,1,118,2,120,model,0.2976214999998774
+0,331,I have a problem with bug. Reference 330. Unrelated: invoice.,technical,technical,1,125,2,127,model,0.41985509999994974
+0,332,Need assistance regarding parcel. Reference 331.,delivery,delivery,1,118,2,120,model,0.3129696000005424
+0,333,I have a problem with refund. Reference 332.,billing,billing,1,120,2,122,model,0.35401980000006006
+0,334,Need assistance regarding account. Reference 333.,access,access,1,118,2,120,model,0.3027437999999165
+0,335,Need assistance regarding bug. Reference 334.,technical,technical,1,118,2,120,model,0.3148599000005561
+0,336,Please help with tracking. Reference 335.,delivery,delivery,1,118,2,120,model,0.30921909999960917
+0,337,Could you check invoice. Reference 336.,billing,billing,1,118,2,120,model,0.30182150000018737
+0,338,Need assistance regarding password. Reference 337.,access,access,1,118,2,120,model,0.307824200000141
+0,339,I have a problem with bug. Reference 338.,technical,technical,1,120,2,122,model,0.3611362999999983
+0,340,Could you check tracking. Reference 339.,delivery,delivery,1,118,2,120,model,0.31877499999973224
+0,341,Could you check refund. Reference 340. Unrelated: bug.,billing,billing,1,123,2,125,model,0.36856839999927615
+0,342,Could you check account. Reference 341.,access,access,1,118,2,120,model,0.33047590000023774
+0,343,Need assistance regarding error. Reference 342.,technical,technical,1,118,2,120,model,0.3218225999999049
+0,344,Could you check tracking. Reference 343.,delivery,delivery,1,118,2,120,model,0.31133409999983996
+0,345,I have a problem with refund. Reference 344.,billing,billing,1,120,2,122,model,0.3708520000000135
+0,346,I have a problem with password. Reference 345.,access,access,1,120,2,122,model,0.3141616000002614
+0,347,Please help with error. Reference 346.,technical,technical,1,118,2,120,model,0.32597640000039974
+0,348,I have a problem with parcel. Reference 347.,delivery,delivery,1,120,2,122,model,0.3821131000004243
+0,349,I have a problem with invoice. Reference 348.,billing,billing,1,120,2,122,model,0.32436539999980596
+0,350,Need assistance regarding account. Reference 349.,access,access,1,118,2,120,model,0.32578899999953137
+0,351,Could you check error. Reference 350. Unrelated: invoice.,technical,technical,1,123,2,125,model,0.45936209999945277
+0,352,I have a problem with tracking. Reference 351.,delivery,delivery,1,120,2,122,model,0.37230519999957323
+0,353,I have a problem with refund. Reference 352.,billing,billing,1,120,2,122,model,0.32170719999976427
+0,354,Please help with login. Reference 353.,access,access,1,118,2,120,model,0.31252169999970647
+0,355,I have a problem with bug. Reference 354.,technical,technical,1,120,2,122,model,0.3815768000004027
+0,356,Please help with tracking. Reference 355.,delivery,delivery,1,118,2,120,model,0.32529300000078365
+0,357,Could you check invoice. Reference 356.,billing,billing,1,118,2,120,model,0.3260239000001093
+0,358,I have a problem with account. Reference 357.,access,access,1,120,2,122,model,0.38966939999954775
+0,359,Need assistance regarding bug. Reference 358.,technical,technical,1,118,2,120,model,0.32088950000070326
+0,360,Please help with shipment. Reference 359.,delivery,delivery,1,118,2,120,model,0.33850970000003144
+0,361,Could you check payment. Reference 360. Unrelated: error.,billing,billing,1,123,2,125,model,0.43151810000017576
+0,362,Could you check login. Reference 361.,access,access,1,118,2,120,model,0.3340860000007524
+0,363,Please help with crash. Reference 362.,technical,technical,1,118,2,120,model,0.340299600000435
+0,364,Need assistance regarding tracking. Reference 363.,delivery,delivery,1,118,2,120,model,0.33667719999994006
+0,365,Please help with invoice. Reference 364.,billing,billing,1,118,2,120,model,0.3241410000000542
+0,366,Need assistance regarding login. Reference 365.,access,access,1,118,2,120,model,0.3315290999998979
+0,367,Please help with crash. Reference 366.,technical,technical,1,118,2,120,model,0.3369024999992689
+0,368,I have a problem with shipment. Reference 367.,delivery,delivery,1,120,2,122,model,0.39875409999967815
+0,369,Could you check payment. Reference 368.,billing,billing,1,118,2,120,model,0.3534279000004972
+0,370,I have a problem with password. Reference 369.,access,access,1,120,2,122,model,0.394684299999426
+0,371,Need assistance regarding crash. Reference 370. Unrelated: parcel.,technical,technical,1,123,2,125,model,0.4438053999992917
+0,372,I have a problem with parcel. Reference 371.,delivery,delivery,1,120,2,122,model,0.4065055000000939
+0,373,Need assistance regarding payment. Reference 372.,billing,billing,1,118,2,120,model,0.3367499999994834
+0,374,Need assistance regarding login. Reference 373.,access,access,1,118,2,120,model,0.34360130000004574
+0,375,Need assistance regarding error. Reference 374.,technical,technical,1,118,2,120,model,0.35380959999929473
+0,376,Please help with tracking. Reference 375.,delivery,delivery,1,118,2,120,model,0.3537053999998534
+0,377,Please help with payment. Reference 376.,billing,billing,1,118,2,120,model,0.3600053999998636
+0,378,I have a problem with password. Reference 377.,access,access,1,120,2,122,model,0.40858570000000327
+0,379,Please help with error. Reference 378.,technical,technical,1,118,2,120,model,0.35332089999974414
+0,380,I have a problem with shipment. Reference 379.,delivery,delivery,1,120,2,122,model,0.4171888000000763
+0,381,Please help with invoice. Reference 380. Unrelated: password.,billing,billing,1,123,2,125,model,0.47189309999976103
+0,382,Need assistance regarding login. Reference 381.,access,access,1,118,2,120,model,0.3586857999998756
+0,383,Need assistance regarding bug. Reference 382.,technical,technical,1,118,2,120,model,0.35860300000058487
+0,384,Please help with tracking. Reference 383.,delivery,delivery,1,118,2,120,model,0.3518127999996068
+0,385,Could you check invoice. Reference 384.,billing,billing,1,118,2,120,model,0.35198829999990267
+0,386,Could you check account. Reference 385.,access,access,1,118,2,120,model,0.36345669999991514
+0,387,Need assistance regarding bug. Reference 386.,technical,technical,1,118,2,120,model,0.35914260000026843
+0,388,I have a problem with shipment. Reference 387.,delivery,delivery,1,120,2,122,model,0.44187849999980244
+0,389,I have a problem with refund. Reference 388.,billing,billing,1,120,2,122,model,0.36223770000015065
+0,390,Please help with login. Reference 389.,access,access,1,118,2,120,model,0.3736655000002429
+0,391,I have a problem with bug. Reference 390. Unrelated: shipment.,technical,technical,1,125,2,127,model,0.500760399999308
+0,392,I have a problem with tracking. Reference 391.,delivery,delivery,1,120,2,122,model,0.3706452000005811
+0,393,Please help with invoice. Reference 392.,billing,billing,1,118,2,120,model,0.37525619999996707
+0,394,Could you check password. Reference 393.,access,access,1,118,2,120,model,0.37819949999993696
+0,395,Could you check bug. Reference 394.,technical,technical,1,118,2,120,model,0.3885245000001305
+0,396,Please help with tracking. Reference 395.,delivery,delivery,1,118,2,120,model,0.37564860000020417
+0,397,Could you check refund. Reference 396.,billing,billing,1,118,2,120,model,0.3770923000001858
+0,398,Need assistance regarding account. Reference 397.,access,access,1,118,2,120,model,0.37119559999973717
+0,399,Need assistance regarding error. Reference 398.,technical,technical,1,118,2,120,model,0.3799254000005021
+0,400,Please help with tracking. Reference 399.,delivery,delivery,1,118,2,120,model,0.38907990000006976
+0,401,Please help with payment. Reference 400. Unrelated: bug.,billing,billing,1,123,2,125,model,0.4430371999997078
+0,402,Could you check login. Reference 401.,access,access,1,118,2,120,model,0.39247079999950074
+0,403,Please help with crash. Reference 402.,technical,technical,1,118,2,120,model,0.3859039999997549
+0,404,Please help with shipment. Reference 403.,delivery,delivery,1,118,2,120,model,0.40332070000022213
+0,405,Could you check payment. Reference 404.,billing,billing,1,118,2,120,model,0.38468790000024455
+0,406,Please help with account. Reference 405.,access,access,1,118,2,120,model,0.37349360000007437
+0,407,Need assistance regarding crash. Reference 406.,technical,technical,1,118,2,120,model,0.3835509999998976
+0,408,Need assistance regarding parcel. Reference 407.,delivery,delivery,1,118,2,120,model,0.3996004000000539
+0,409,I have a problem with refund. Reference 408.,billing,billing,1,120,2,122,model,0.45867920000000595
+0,410,Need assistance regarding account. Reference 409.,access,access,1,118,2,120,model,0.4108333999993192
+0,411,Need assistance regarding bug. Reference 410. Unrelated: refund.,technical,technical,1,123,2,125,model,0.46808489999966696
+0,412,Need assistance regarding tracking. Reference 411.,delivery,delivery,1,118,2,120,model,0.403397799999766
+0,413,Could you check refund. Reference 412.,billing,billing,1,118,2,120,model,0.39497729999948206
+0,414,Please help with account. Reference 413.,access,access,1,118,2,120,model,0.42356309999922814
+0,415,Could you check crash. Reference 414.,technical,technical,1,118,2,120,model,0.4199439000003622
+0,416,Need assistance regarding tracking. Reference 415.,delivery,delivery,1,118,2,120,model,0.41714389999924606
+0,417,Need assistance regarding refund. Reference 416.,billing,billing,1,118,2,120,model,0.45559250000042084
+0,418,Please help with account. Reference 417.,access,access,1,118,2,120,model,0.40057859999978973
+0,419,Please help with error. Reference 418.,technical,technical,1,118,2,120,model,0.4203764999992927
+0,420,Could you check tracking. Reference 419.,delivery,delivery,1,118,2,120,model,0.4222546999999395
+0,421,Please help with refund. Reference 420. Unrelated: bug.,billing,billing,1,123,2,125,model,0.5602281999999832
+0,422,Need assistance regarding password. Reference 421.,access,access,1,118,2,120,model,0.4364464999998745
+0,423,Please help with error. Reference 422.,technical,technical,1,118,2,120,model,0.428060799999912
+0,424,Could you check shipment. Reference 423.,delivery,delivery,1,118,2,120,model,0.44468870000036986
+0,425,Need assistance regarding payment. Reference 424.,billing,billing,1,118,2,120,model,0.44487649999973655
+0,426,Need assistance regarding account. Reference 425.,access,access,1,118,2,120,model,0.4624729000006482
+0,427,I have a problem with crash. Reference 426.,technical,technical,1,120,2,122,model,0.5477601000002323
+0,428,I have a problem with tracking. Reference 427.,delivery,delivery,1,120,2,122,model,0.4744401999996626
+0,429,Need assistance regarding refund. Reference 428.,billing,billing,1,118,2,120,model,0.4787845999999263
+0,430,Need assistance regarding account. Reference 429.,access,access,1,118,2,120,model,0.4787393999995402
+0,431,Please help with crash. Reference 430. Unrelated: parcel.,technical,technical,1,123,2,125,model,0.6104996999993091
+0,432,I have a problem with shipment. Reference 431.,delivery,delivery,1,120,2,122,model,0.6091733000002932
+0,433,Please help with refund. Reference 432.,billing,billing,1,118,2,120,model,0.4612665000004199
+0,434,Need assistance regarding account. Reference 433.,access,access,1,118,2,120,model,0.5037313000002541
+0,435,I have a problem with crash. Reference 434.,technical,technical,1,120,2,122,model,0.6097472000001289
+0,436,Need assistance regarding shipment. Reference 435.,delivery,delivery,1,118,2,120,model,0.5408454999997048
+0,437,I have a problem with invoice. Reference 436.,billing,billing,1,120,2,122,model,0.6189067999994222
+0,438,Could you check login. Reference 437.,access,access,1,118,2,120,model,0.5460807999997996
+0,439,Could you check bug. Reference 438.,technical,technical,1,118,2,120,model,0.5583912000001874
+0,440,Need assistance regarding tracking. Reference 439.,delivery,delivery,1,118,2,120,model,0.5824432999997953
+0,441,I have a problem with refund. Reference 440. Unrelated: bug.,billing,billing,1,125,2,127,model,0.7929393999993408
+0,442,Need assistance regarding password. Reference 441.,access,access,1,118,2,120,model,0.567599699999846
+0,443,I have a problem with crash. Reference 442.,technical,technical,1,120,2,122,model,0.7237466999995377
+0,444,Could you check shipment. Reference 443.,delivery,delivery,1,118,2,120,model,0.6129242999995768
+0,445,Could you check refund. Reference 444.,billing,billing,1,118,2,120,model,0.6323746999996729
+0,446,Could you check account. Reference 445.,access,access,1,118,2,120,model,0.6254357000007076
+0,447,Could you check crash. Reference 446.,technical,technical,1,118,2,120,model,0.6396414000000732
+0,448,Could you check parcel. Reference 447.,delivery,delivery,1,118,2,120,model,0.6349726999997074
+0,449,Need assistance regarding payment. Reference 448.,billing,billing,1,118,2,120,model,0.6369160000003831
+0,450,Need assistance regarding password. Reference 449.,access,access,1,118,2,120,model,0.6326769999996031
+0,451,Need assistance regarding bug. Reference 450. Unrelated: login.,technical,technical,1,123,2,125,model,0.9677747999994608
+0,452,Need assistance regarding parcel. Reference 451.,delivery,delivery,1,118,2,120,model,0.6354589000002306
+0,453,Could you check refund. Reference 452.,billing,billing,1,118,2,120,model,0.636253000000579
+0,454,I have a problem with password. Reference 453.,access,access,1,120,2,122,model,0.7634155000005194
+0,455,Need assistance regarding bug. Reference 454.,technical,technical,1,118,2,120,model,0.6496853999997256
+0,456,Need assistance regarding shipment. Reference 455.,delivery,delivery,1,118,2,120,model,0.6330520000001343
+0,457,Could you check invoice. Reference 456.,billing,billing,1,118,2,120,model,0.6138602000000901
+0,458,Need assistance regarding account. Reference 457.,access,access,1,118,2,120,model,0.6051561000003858
+0,459,Need assistance regarding bug. Reference 458.,technical,technical,1,118,2,120,model,0.6485927000003358
+0,460,I have a problem with tracking. Reference 459.,delivery,delivery,1,120,2,122,model,0.735521399999925
+0,461,Please help with refund. Reference 460. Unrelated: account.,billing,billing,1,123,2,125,model,0.7940873999996256
+0,462,Could you check account. Reference 461.,access,access,1,118,2,120,model,0.6086304999998902
+0,463,Need assistance regarding crash. Reference 462.,technical,technical,1,118,2,120,model,0.6375127000001157
+0,464,Need assistance regarding shipment. Reference 463.,delivery,delivery,1,118,2,120,model,0.5915666999999303
+0,465,I have a problem with invoice. Reference 464.,billing,billing,1,120,2,122,model,0.794244499999877
+0,466,I have a problem with login. Reference 465.,access,access,1,120,2,122,model,0.6410133999997925
+0,467,Need assistance regarding crash. Reference 466.,technical,technical,1,118,2,120,model,0.6275914000007106
+0,468,Could you check tracking. Reference 467.,delivery,delivery,1,118,2,120,model,0.6198301999993419
+0,469,Need assistance regarding payment. Reference 468.,billing,billing,1,118,2,120,model,0.6097796000003655
+0,470,Please help with account. Reference 469.,access,access,1,118,2,120,model,0.614115700000184
+0,471,Need assistance regarding error. Reference 470. Unrelated: account.,technical,technical,1,123,2,125,model,0.8060560000003534
+0,472,Need assistance regarding parcel. Reference 471.,delivery,delivery,1,118,2,120,model,0.615233999999873
+0,473,Please help with payment. Reference 472.,billing,billing,1,118,2,120,model,0.61460790000001
+0,474,Please help with account. Reference 473.,access,access,1,118,2,120,model,0.6197990000000573
+0,475,Could you check crash. Reference 474.,technical,technical,1,118,2,120,model,0.6371447999999873
+0,476,Please help with shipment. Reference 475.,delivery,delivery,1,118,2,120,model,0.7864171999999598
+0,477,Please help with refund. Reference 476.,billing,billing,1,118,2,120,model,0.6527029000008042
+0,478,Please help with account. Reference 477.,access,access,1,118,2,120,model,0.6214448999999149
+0,479,I have a problem with error. Reference 478.,technical,technical,1,120,2,122,model,0.7818268000000899
+0,480,Could you check parcel. Reference 479.,delivery,delivery,1,118,2,120,model,0.6104277000004004
+0,481,Please help with invoice. Reference 480. Unrelated: crash.,billing,billing,1,123,2,125,model,0.81112739999935
+0,482,Could you check login. Reference 481.,access,access,1,118,2,120,model,0.6153388000002451
+0,483,Need assistance regarding error. Reference 482.,technical,technical,1,118,2,120,model,0.6236389999994572
+0,484,I have a problem with shipment. Reference 483.,delivery,delivery,1,120,2,122,model,0.7601484999995591
+0,485,Need assistance regarding payment. Reference 484.,billing,billing,1,118,2,120,model,0.637666700000409
+0,486,I have a problem with account. Reference 485.,access,access,1,120,2,122,model,0.7354143000002296
+0,487,I have a problem with crash. Reference 486.,technical,technical,1,120,2,122,model,0.6329385999997612
+0,488,Need assistance regarding shipment. Reference 487.,delivery,delivery,1,118,2,120,model,0.679275399999824
+0,489,I have a problem with payment. Reference 488.,billing,billing,1,120,2,122,model,0.7484235000001718
+0,490,I have a problem with login. Reference 489.,access,access,1,120,2,122,model,0.6495084999996834
+0,491,Need assistance regarding crash. Reference 490. Unrelated: tracking.,technical,technical,1,123,2,125,model,0.8109955999998419
+0,492,Could you check tracking. Reference 491.,delivery,delivery,1,118,2,120,model,0.6173073999998451
+0,493,Please help with payment. Reference 492.,billing,billing,1,118,2,120,model,0.60178630000064
+0,494,Could you check login. Reference 493.,access,access,1,118,2,120,model,0.6156836000000112
+0,495,I have a problem with bug. Reference 494.,technical,technical,1,120,2,122,model,0.7142186999999467
+0,496,Need assistance regarding shipment. Reference 495.,delivery,delivery,1,118,2,120,model,0.6145033999991938
+0,497,Could you check refund. Reference 496.,billing,billing,1,118,2,120,model,0.5998796000003495
+0,498,Need assistance regarding account. Reference 497.,access,access,1,118,2,120,model,0.6205055999998876
+0,499,Could you check bug. Reference 498.,technical,technical,1,118,2,120,model,0.5907682000006389
+0,500,Could you check tracking. Reference 499.,delivery,delivery,1,118,2,120,model,0.6241772000003039
+0,501,Need assistance regarding invoice. Reference 500. Unrelated: crash.,billing,billing,1,123,2,125,model,0.7898657999994612
+0,502,Need assistance regarding password. Reference 501.,access,access,1,118,2,120,model,0.6282312000003003
+0,503,Could you check bug. Reference 502.,technical,technical,1,118,2,120,model,0.6158058999999412
+0,504,Could you check parcel. Reference 503.,delivery,delivery,1,118,2,120,model,0.6307268000000477
+0,505,Could you check payment. Reference 504.,billing,billing,1,118,2,120,model,0.6198332000003575
+0,506,Need assistance regarding password. Reference 505.,access,access,1,118,2,120,model,0.5964350000003833
+0,507,Please help with error. Reference 506.,technical,technical,1,118,2,120,model,0.6141120000002047
+0,508,Please help with parcel. Reference 507.,delivery,delivery,1,118,2,120,model,0.6220955999997386
+0,509,Need assistance regarding payment. Reference 508.,billing,billing,1,118,2,120,model,0.6112087999999858
+0,510,I have a problem with login. Reference 509.,access,access,1,120,2,122,model,0.7070658000002368
+0,511,Could you check bug. Reference 510. Unrelated: payment.,technical,technical,1,123,2,125,model,0.8185383999998521
+0,512,Could you check shipment. Reference 511.,delivery,delivery,1,118,2,120,model,0.6287004999994679
+0,513,I have a problem with payment. Reference 512.,billing,billing,1,120,2,122,model,0.7244793999998365
+0,514,Please help with account. Reference 513.,access,access,1,118,2,120,model,0.6156931000004988
+0,515,Please help with bug. Reference 514.,technical,technical,1,118,2,120,model,0.6384821000001466
+0,516,Need assistance regarding tracking. Reference 515.,delivery,delivery,1,118,2,120,model,0.6280874000003678
+0,517,Could you check invoice. Reference 516.,billing,billing,1,118,2,120,model,0.6024898999994548
+0,518,I have a problem with account. Reference 517.,access,access,1,120,2,122,model,0.7508686000001035
+0,519,Could you check crash. Reference 518.,technical,technical,1,118,2,120,model,0.5950338000002375
+0,520,Need assistance regarding tracking. Reference 519.,delivery,delivery,1,118,2,120,model,0.6273336000003837
+0,521,I have a problem with invoice. Reference 520. Unrelated: account.,billing,billing,1,125,2,127,model,0.8920117999996364
+0,522,Could you check login. Reference 521.,access,access,1,118,2,120,model,0.6157962999996016
+0,523,Could you check crash. Reference 522.,technical,technical,1,118,2,120,model,0.6075216000008368
+0,524,Could you check tracking. Reference 523.,delivery,delivery,1,118,2,120,model,0.6464951999996629
+0,525,Could you check payment. Reference 524.,billing,billing,1,118,2,120,model,0.6296949000006862
+0,526,Need assistance regarding password. Reference 525.,access,access,1,118,2,120,model,0.6120669000001726
+0,527,I have a problem with crash. Reference 526.,technical,technical,1,120,2,122,model,0.7329523999997036
+0,528,Need assistance regarding shipment. Reference 527.,delivery,delivery,1,118,2,120,model,0.6051926000000094
+0,529,Could you check payment. Reference 528.,billing,billing,1,118,2,120,model,0.620466999999735
+0,530,Need assistance regarding password. Reference 529.,access,access,1,118,2,120,model,0.6164507000003141
+0,531,Could you check crash. Reference 530. Unrelated: shipment.,technical,technical,1,123,2,125,model,0.9804561000000831
+0,532,Could you check tracking. Reference 531.,delivery,delivery,1,118,2,120,model,0.6340786999999182
+0,533,Could you check payment. Reference 532.,billing,billing,1,118,2,120,model,0.6144678000000567
+0,534,Need assistance regarding account. Reference 533.,access,access,1,118,2,120,model,0.6212692999997671
+0,535,Could you check bug. Reference 534.,technical,technical,1,118,2,120,model,0.6082513999999719
+0,536,I have a problem with shipment. Reference 535.,delivery,delivery,1,120,2,122,model,0.7357296000000133
+0,537,Please help with refund. Reference 536.,billing,billing,1,118,2,120,model,0.6199892000004184
+0,538,Could you check account. Reference 537.,access,access,1,118,2,120,model,0.6067226000004666
+0,539,I have a problem with bug. Reference 538.,technical,technical,1,120,2,122,model,0.7283344999996189
+0,540,Please help with parcel. Reference 539.,delivery,delivery,1,118,2,120,model,0.5925415000001522
+0,541,Need assistance regarding payment. Reference 540. Unrelated: tracking.,billing,billing,1,123,2,125,model,0.7715809999999692
+0,542,Need assistance regarding account. Reference 541.,access,access,1,118,2,120,model,0.6270041999996465
+0,543,I have a problem with crash. Reference 542.,technical,technical,1,120,2,122,model,0.7579875000001266
+0,544,Please help with shipment. Reference 543.,delivery,delivery,1,118,2,120,model,0.6412097000002177
+0,545,Need assistance regarding refund. Reference 544.,billing,billing,1,118,2,120,model,0.602619300000697
+0,546,Please help with password. Reference 545.,access,access,1,118,2,120,model,0.6131046000000424
+0,547,I have a problem with crash. Reference 546.,technical,technical,1,120,2,122,model,0.7129570999995849
+0,548,Need assistance regarding tracking. Reference 547.,delivery,delivery,1,118,2,120,model,0.6232378000004246
+0,549,Need assistance regarding refund. Reference 548.,billing,billing,1,118,2,120,model,0.6264080000000831
+0,550,I have a problem with account. Reference 549.,access,access,1,120,2,122,model,0.7444601000006514
+0,551,Please help with error. Reference 550. Unrelated: account.,technical,technical,1,123,2,125,model,0.7768000000005486
+0,552,Could you check tracking. Reference 551.,delivery,delivery,1,118,2,120,model,0.614511599999787
+0,553,Could you check invoice. Reference 552.,billing,billing,1,118,2,120,model,0.6197850999997172
+0,554,Need assistance regarding password. Reference 553.,access,access,1,118,2,120,model,0.6209281000001283
+0,555,I have a problem with error. Reference 554.,technical,technical,1,120,2,122,model,0.7582812999999078
+0,556,Please help with tracking. Reference 555.,delivery,delivery,1,118,2,120,model,0.6246341000005486
+0,557,Could you check payment. Reference 556.,billing,billing,1,118,2,120,model,0.6321061999997255
+0,558,Could you check account. Reference 557.,access,access,1,118,2,120,model,0.6308977999997296
+0,559,Need assistance regarding crash. Reference 558.,technical,technical,1,118,2,120,model,0.5983969999997498
+0,560,I have a problem with tracking. Reference 559.,delivery,delivery,1,120,2,122,model,0.7526517999995121
+0,561,Need assistance regarding invoice. Reference 560. Unrelated: account.,billing,billing,1,123,2,125,model,0.7749519999997574
+0,562,Please help with password. Reference 561.,access,access,1,118,2,120,model,0.6265314000002036
+0,563,Could you check crash. Reference 562.,technical,technical,1,118,2,120,model,0.6019567000003008
+0,564,I have a problem with shipment. Reference 563.,delivery,delivery,1,120,2,122,model,0.758760099999563
+0,565,I have a problem with payment. Reference 564.,billing,billing,1,120,2,122,model,0.6641710000003513
+0,566,I have a problem with password. Reference 565.,access,access,1,120,2,122,model,0.6723529000000781
+0,567,I have a problem with bug. Reference 566.,technical,technical,1,120,2,122,model,0.6288864999996804
+0,568,Could you check shipment. Reference 567.,delivery,delivery,1,118,2,120,model,0.6112619000004997
+0,569,Please help with invoice. Reference 568.,billing,billing,1,118,2,120,model,0.5665229999995063
+0,570,I have a problem with login. Reference 569.,access,access,1,120,2,122,model,0.7604210999998031
+0,571,Could you check crash. Reference 570. Unrelated: invoice.,technical,technical,1,123,2,125,model,0.7948713000005228
+0,572,Please help with parcel. Reference 571.,delivery,delivery,1,118,2,120,model,0.5692472000000635
+0,573,Please help with invoice. Reference 572.,billing,billing,1,118,2,120,model,0.5732434999999896
+0,574,I have a problem with login. Reference 573.,access,access,1,120,2,122,model,0.6521952999992209
+0,575,Could you check bug. Reference 574.,technical,technical,1,118,2,120,model,0.5453960000004372
+0,576,I have a problem with shipment. Reference 575.,delivery,delivery,1,120,2,122,model,0.6343415999999706
+0,577,Please help with refund. Reference 576.,billing,billing,1,118,2,120,model,0.5324444999996558
+0,578,Need assistance regarding password. Reference 577.,access,access,1,118,2,120,model,0.5328472000001057
+0,579,Please help with bug. Reference 578.,technical,technical,1,118,2,120,model,0.5305718999998135
+0,580,Please help with parcel. Reference 579.,delivery,delivery,1,118,2,120,model,0.5426102000001265
+0,581,Need assistance regarding refund. Reference 580. Unrelated: bug.,billing,billing,1,123,2,125,model,0.6426615000000311
+0,582,Please help with account. Reference 581.,access,access,1,118,2,120,model,0.49680070000067644
+0,583,I have a problem with error. Reference 582.,technical,technical,1,120,2,122,model,0.5403582999997525
+0,584,Please help with parcel. Reference 583.,delivery,delivery,1,118,2,120,model,0.4650201000004017
+0,585,Could you check payment. Reference 584.,billing,billing,1,118,2,120,model,0.44255710000015824
+0,586,Please help with login. Reference 585.,access,access,1,118,2,120,model,0.4324163999999655
+0,587,Need assistance regarding crash. Reference 586.,technical,technical,1,118,2,120,model,0.4508956000008766
+0,588,Need assistance regarding tracking. Reference 587.,delivery,delivery,1,118,2,120,model,0.4080396999997902
+0,589,Please help with payment. Reference 588.,billing,billing,1,118,2,120,model,0.4117002000002685
+0,590,Need assistance regarding login. Reference 589.,access,access,1,118,2,120,model,0.4040021999999226
+0,591,Please help with crash. Reference 590. Unrelated: account.,technical,technical,1,123,2,125,model,0.508556700000554
+0,592,Please help with shipment. Reference 591.,delivery,delivery,1,118,2,120,model,0.4060278999995717
+0,593,Could you check invoice. Reference 592.,billing,billing,1,118,2,120,model,0.38830379999944853
+0,594,Could you check account. Reference 593.,access,access,1,118,2,120,model,0.39283380000051693
+0,595,Could you check error. Reference 594.,technical,technical,1,118,2,120,model,0.39543919999960053
+0,596,Need assistance regarding tracking. Reference 595.,delivery,delivery,1,118,2,120,model,0.3774803000005704
+0,597,Please help with invoice. Reference 596.,billing,billing,1,118,2,120,model,0.39485980000063137
+0,598,I have a problem with account. Reference 597.,access,access,1,120,2,122,model,0.43552249999993364
+0,599,Need assistance regarding error. Reference 598.,technical,technical,1,118,2,120,model,0.3717189999997572
+0,600,Need assistance regarding shipment. Reference 599.,delivery,delivery,1,118,2,120,model,0.3730552000006355
+0,601,Need assistance regarding refund. Reference 600. Unrelated: error.,billing,billing,1,123,2,125,model,0.4354003999997076
+0,602,Please help with account. Reference 601.,access,access,1,118,2,120,model,0.3696694000000207
+0,603,Need assistance regarding error. Reference 602.,technical,technical,1,118,2,120,model,0.3536782999999559
+0,604,Could you check tracking. Reference 603.,delivery,delivery,1,118,2,120,model,0.3524939999997514
+0,605,I have a problem with refund. Reference 604.,billing,billing,1,120,2,122,model,0.42291860000023007
+0,606,Need assistance regarding account. Reference 605.,access,access,1,118,2,120,model,0.35545300000012503
+0,607,Please help with crash. Reference 606.,technical,technical,1,118,2,120,model,0.3433359999999084
+0,608,Please help with shipment. Reference 607.,delivery,delivery,1,118,2,120,model,0.3591236999991452
+0,609,Please help with refund. Reference 608.,billing,billing,1,118,2,120,model,0.3467205000006288
+0,610,Could you check account. Reference 609.,access,access,1,118,2,120,model,0.3367382999995243
+0,611,Please help with crash. Reference 610. Unrelated: parcel.,technical,technical,1,123,2,125,model,0.42520280000007915
+0,612,Could you check parcel. Reference 611.,delivery,delivery,1,118,2,120,model,0.3377173999997467
+0,613,Please help with payment. Reference 612.,billing,billing,1,118,2,120,model,0.33140300000013667
+0,614,Could you check login. Reference 613.,access,access,1,118,2,120,model,0.3342319999992469
+0,615,Need assistance regarding bug. Reference 614.,technical,technical,1,118,2,120,model,0.3222406000004412
+0,616,Please help with parcel. Reference 615.,delivery,delivery,1,118,2,120,model,0.32957189999979164
+0,617,Could you check refund. Reference 616.,billing,billing,1,118,2,120,model,0.3347613999994792
+0,618,Please help with login. Reference 617.,access,access,1,118,2,120,model,0.32983210000020335
+0,619,I have a problem with bug. Reference 618.,technical,technical,1,120,2,122,model,0.39282399999956397
+0,620,Need assistance regarding shipment. Reference 619.,delivery,delivery,1,118,2,120,model,0.3087574000001041
+0,621,Please help with invoice. Reference 620. Unrelated: bug.,billing,billing,1,123,2,125,model,0.40480829999978596
+0,622,Please help with login. Reference 621.,access,access,1,118,2,120,model,0.3234289000001809
+0,623,I have a problem with error. Reference 622.,technical,technical,1,120,2,122,model,0.3766414000001532
+0,624,Please help with tracking. Reference 623.,delivery,delivery,1,118,2,120,model,0.3125446000003649
+0,625,Could you check payment. Reference 624.,billing,billing,1,118,2,120,model,0.3231307000005472
+0,626,I have a problem with password. Reference 625.,access,access,1,120,2,122,model,0.3553431999998793
+0,627,Could you check error. Reference 626.,technical,technical,1,118,2,120,model,0.32470459999967716
+0,628,Could you check tracking. Reference 627.,delivery,delivery,1,118,2,120,model,0.32269220000034693
+0,629,I have a problem with invoice. Reference 628.,billing,billing,1,120,2,122,model,0.3472082999996928
+0,630,Need assistance regarding password. Reference 629.,access,access,1,118,2,120,model,0.3031810000002224
+0,631,I have a problem with crash. Reference 630. Unrelated: parcel.,technical,technical,1,125,2,127,model,0.42533540000022185
+0,632,Please help with shipment. Reference 631.,delivery,delivery,1,118,2,120,model,0.3059124999999767
+0,633,I have a problem with payment. Reference 632.,billing,billing,1,120,2,122,model,0.3500553999992917
+0,634,Need assistance regarding login. Reference 633.,access,access,1,118,2,120,model,0.3028041999996276
+0,635,Could you check error. Reference 634.,technical,technical,1,118,2,120,model,0.29538490000049933
+0,636,Could you check shipment. Reference 635.,delivery,delivery,1,118,2,120,model,0.2981182000003173
+0,637,Could you check refund. Reference 636.,billing,billing,1,118,2,120,model,0.29809780000050523
+0,638,Please help with account. Reference 637.,access,access,1,118,2,120,model,0.2843823000002885
+0,639,I have a problem with crash. Reference 638.,technical,technical,1,120,2,122,model,0.33729570000014064
+0,640,Please help with shipment. Reference 639.,delivery,delivery,1,118,2,120,model,0.28465349999987666
+0,641,Please help with payment. Reference 640. Unrelated: error.,billing,billing,1,123,2,125,model,0.33666339999945194
+0,642,Need assistance regarding account. Reference 641.,access,access,1,118,2,120,model,0.29999750000024505
+0,643,Need assistance regarding error. Reference 642.,technical,technical,1,118,2,120,model,0.31099280000034923
+0,644,Could you check tracking. Reference 643.,delivery,delivery,1,118,2,120,model,0.32154590000027383
+0,645,Please help with invoice. Reference 644.,billing,billing,1,118,2,120,model,0.3379034999998112
+0,646,Need assistance regarding login. Reference 645.,access,access,1,118,2,120,model,0.3123870999997962
+0,647,Could you check crash. Reference 646.,technical,technical,1,118,2,120,model,0.29723329999978887
+0,648,Need assistance regarding parcel. Reference 647.,delivery,delivery,1,118,2,120,model,0.2775037000001248
+0,649,Could you check payment. Reference 648.,billing,billing,1,118,2,120,model,0.2758864999996149
+0,650,I have a problem with password. Reference 649.,access,access,1,120,2,122,model,0.33550300000024436
+0,651,Please help with error. Reference 650. Unrelated: invoice.,technical,access,0,123,2,125,model,0.3532285999999658
+0,652,I have a problem with tracking. Reference 651.,delivery,delivery,1,120,2,122,model,0.3218145999999251
+0,653,Could you check invoice. Reference 652.,billing,billing,1,118,2,120,model,0.28500609999991866
+0,654,Could you check login. Reference 653.,access,access,1,118,2,120,model,0.32860530000016297
+0,655,Please help with crash. Reference 654.,technical,technical,1,118,2,120,model,0.2659496999995099
+0,656,Need assistance regarding tracking. Reference 655.,delivery,delivery,1,118,2,120,model,0.27080690000002505
+0,657,I have a problem with invoice. Reference 656.,billing,billing,1,120,2,122,model,0.33549070000026404
+0,658,I have a problem with login. Reference 657.,access,access,1,120,2,122,model,0.27948599999945145
+0,659,Could you check bug. Reference 658.,technical,technical,1,118,2,120,model,0.271359699999266
+0,660,Need assistance regarding shipment. Reference 659.,delivery,delivery,1,118,2,120,model,0.2872439000002487
+0,661,Please help with payment. Reference 660. Unrelated: crash.,billing,billing,1,123,2,125,model,0.3482821999996304
+0,662,Please help with login. Reference 661.,access,access,1,118,2,120,model,0.276633700000275
+0,663,Need assistance regarding error. Reference 662.,technical,technical,1,118,2,120,model,0.2678481999992073
+0,664,Need assistance regarding parcel. Reference 663.,delivery,delivery,1,118,2,120,model,0.27115689999936876
+0,665,Need assistance regarding payment. Reference 664.,billing,billing,1,118,2,120,model,0.2770377999995617
+0,666,Please help with login. Reference 665.,access,access,1,118,2,120,model,0.27255569999942963
+0,667,Please help with error. Reference 666.,technical,technical,1,118,2,120,model,0.3221223000000464
+0,668,I have a problem with tracking. Reference 667.,delivery,delivery,1,120,2,122,model,0.3301733999996941
+0,669,Need assistance regarding payment. Reference 668.,billing,billing,1,118,2,120,model,0.26890430000003107
+0,670,Could you check account. Reference 669.,access,access,1,118,2,120,model,0.2784025000000838
+0,671,Need assistance regarding crash. Reference 670. Unrelated: invoice.,technical,technical,1,123,2,125,model,0.3472033999996711
+0,672,Need assistance regarding tracking. Reference 671.,delivery,delivery,1,118,2,120,model,0.2842432999996163
+0,673,Please help with payment. Reference 672.,billing,billing,1,118,2,120,model,0.28649200000018027
+0,674,Could you check login. Reference 673.,access,access,1,118,2,120,model,0.39918609999949695
+0,675,Could you check bug. Reference 674.,technical,technical,1,118,2,120,model,0.3251340999995591
+0,676,Could you check shipment. Reference 675.,delivery,delivery,1,118,2,120,model,0.3237644000000728
+0,677,Please help with invoice. Reference 676.,billing,billing,1,118,2,120,model,0.31629659999998694
+0,678,Please help with account. Reference 677.,access,access,1,118,2,120,model,0.32862550000027113
+0,679,I have a problem with bug. Reference 678.,technical,technical,1,120,2,122,model,0.38932440000007773
+0,680,Could you check tracking. Reference 679.,delivery,delivery,1,118,2,120,model,0.28495770000063203
+0,681,I have a problem with payment. Reference 680. Unrelated: password.,billing,billing,1,125,2,127,model,0.3760216999999102
+0,682,Could you check password. Reference 681.,access,access,1,118,2,120,model,0.27724229999967065
+0,683,I have a problem with crash. Reference 682.,technical,technical,1,120,2,122,model,0.34398779999992257
+0,684,I have a problem with parcel. Reference 683.,delivery,delivery,1,120,2,122,model,0.3198480000000927
+0,685,Please help with payment. Reference 684.,billing,billing,1,118,2,120,model,0.2750476000001072
+0,686,Need assistance regarding password. Reference 685.,access,access,1,118,2,120,model,0.27782980000029056
+0,687,Need assistance regarding error. Reference 686.,technical,technical,1,118,2,120,model,0.29630940000060946
+0,688,Could you check parcel. Reference 687.,delivery,delivery,1,118,2,120,model,0.2806100999996488
+0,689,Could you check payment. Reference 688.,billing,billing,1,118,2,120,model,0.2921519999999873
+0,690,Need assistance regarding password. Reference 689.,access,access,1,118,2,120,model,0.2910817000001771
+0,691,Need assistance regarding crash. Reference 690. Unrelated: account.,technical,technical,1,123,2,125,model,0.368562299999212
+0,692,Could you check tracking. Reference 691.,delivery,delivery,1,118,2,120,model,0.30036629999995057
+0,693,Please help with payment. Reference 692.,billing,billing,1,118,2,120,model,0.2764413000004424
+0,694,Please help with login. Reference 693.,access,access,1,118,2,120,model,0.2974385000006805
+0,695,Need assistance regarding error. Reference 694.,technical,technical,1,118,2,120,model,0.28794920000018465
+0,696,Please help with tracking. Reference 695.,delivery,delivery,1,118,2,120,model,0.2898833999997805
+0,697,Could you check invoice. Reference 696.,billing,billing,1,118,2,120,model,0.31072649999987334
+0,698,Please help with login. Reference 697.,access,access,1,118,2,120,model,0.2779084000003422
+0,699,Please help with bug. Reference 698.,technical,technical,1,118,2,120,model,0.2950847000001886
+0,700,Need assistance regarding parcel. Reference 699.,delivery,delivery,1,118,2,120,model,0.28502519999983633
+0,701,Please help with tracking. Reference 323.,delivery,delivery,1,118,2,120,model,0.2864703000004738
+0,702,I have a problem with refund. Reference 388.,billing,billing,1,120,2,122,model,0.34592609999981505
+0,703,I have a problem with error. Reference 554.,technical,technical,1,120,2,122,model,0.2995334000006551
+0,704,Could you check tracking. Reference 627.,delivery,delivery,1,118,2,120,model,0.30204740000044694
+0,705,I have a problem with bug. Reference 314.,technical,technical,1,120,2,122,model,0.34841340000002674
+0,706,I have a problem with bug. Reference 566.,technical,technical,1,120,2,122,model,0.25778039999931934
+0,707,Could you check invoice. Reference 456.,billing,billing,1,118,2,120,model,0.2994058000003861
+0,708,Need assistance regarding account. Reference 225.,access,access,1,118,2,120,model,0.28943359999993845
+0,709,I have a problem with refund. Reference 332.,billing,billing,1,120,2,122,model,0.34522390000074665
+0,710,Need assistance regarding password. Reference 105.,access,access,1,118,2,120,model,0.294050900000002
+0,711,Could you check parcel. Reference 43.,delivery,delivery,1,117,2,119,model,0.342893400000321
+0,712,Could you check payment. Reference 72.,billing,billing,1,117,2,119,model,0.28680439999970986
+0,713,Need assistance regarding password. Reference 629.,access,access,1,118,2,120,model,0.2869376000007833
+0,714,Need assistance regarding invoice. Reference 240. Unrelated: password.,billing,billing,1,123,2,125,model,0.35112520000075165
+0,715,Need assistance regarding invoice. Reference 500. Unrelated: crash.,billing,billing,1,123,2,125,model,0.3357930000001943
+0,716,Please help with login. Reference 353.,access,access,1,118,2,120,model,0.29399539999940316
+0,717,Please help with refund. Reference 120. Unrelated: error.,billing,billing,1,123,2,125,model,0.3608683000002202
+0,718,Could you check password. Reference 173.,access,access,1,118,2,120,model,0.30878170000050886
+0,719,Please help with bug. Reference 306.,technical,technical,1,118,2,120,model,0.3068992000007711
+0,720,Please help with parcel. Reference 307.,delivery,delivery,1,118,2,120,model,0.3065000999995391
+0,721,Need assistance regarding login. Reference 365.,access,access,1,118,2,120,model,0.30073650000031193
+0,722,I have a problem with tracking. Reference 111.,delivery,delivery,1,120,2,122,model,0.3601485999997749
+0,723,I have a problem with payment. Reference 260. Unrelated: login.,billing,billing,1,125,2,127,model,0.3744021000002249
+0,724,Could you check bug. Reference 198.,technical,technical,1,118,2,120,model,0.302217099999325
+0,725,Please help with error. Reference 286.,technical,technical,1,118,2,120,model,0.3031600000003891
+0,726,Need assistance regarding payment. Reference 236.,billing,billing,1,118,2,120,model,0.37151900000026217
+0,727,Please help with error. Reference 418.,technical,technical,1,118,2,120,model,0.33474240000032296
+0,728,Could you check invoice. Reference 552.,billing,billing,1,118,2,120,model,0.3194063000000824
+0,729,I have a problem with password. Reference 453.,access,access,1,120,2,122,model,0.36879030000000057
+0,730,Could you check crash. Reference 46.,technical,technical,1,117,2,119,model,0.3485086999999112
+0,731,Could you check bug. Reference 66.,technical,technical,1,117,2,119,model,0.30312750000030064
+0,732,Could you check crash. Reference 474.,technical,technical,1,118,2,120,model,0.3204831999992166
+0,733,Could you check bug. Reference 198.,technical,technical,1,118,2,120,model,0.3428446999996595
+0,734,Please help with error. Reference 506.,technical,technical,1,118,2,120,model,0.3265668000003643
+0,735,I have a problem with tracking. Reference 459.,delivery,delivery,1,120,2,122,model,0.3728392000002714
+0,736,Could you check error. Reference 634.,technical,technical,1,118,2,120,model,0.3139289999999164
+0,737,Could you check parcel. Reference 611.,delivery,delivery,1,118,2,120,model,0.34936390000075335
+0,738,Please help with login. Reference 233.,access,access,1,118,2,120,model,0.3090657000002466
+0,739,Need assistance regarding parcel. Reference 407.,delivery,delivery,1,118,2,120,model,0.3212628000001132
+0,740,Need assistance regarding crash. Reference 98.,technical,technical,1,117,2,119,model,0.30711499999961234
+0,741,Need assistance regarding invoice. Reference 244.,billing,billing,1,118,2,120,model,0.3177227000005587
+0,742,Please help with account. Reference 677.,access,access,1,118,2,120,model,0.32011549999970157
+0,743,I have a problem with payment. Reference 488.,billing,billing,1,120,2,122,model,0.38627439999982016
+0,744,Need assistance regarding bug. Reference 274.,technical,technical,1,118,2,120,model,0.3194954000000507
+0,745,Need assistance regarding refund. Reference 416.,billing,billing,1,118,2,120,model,0.3317749999996522
+0,746,I have a problem with invoice. Reference 656.,billing,billing,1,120,2,122,model,0.3962250000004133
+0,747,Need assistance regarding invoice. Reference 216.,billing,billing,1,118,2,120,model,0.3270879000001514
+0,748,Please help with tracking. Reference 263.,delivery,delivery,1,118,2,120,model,0.33229340000070806
+0,749,I have a problem with error. Reference 554.,technical,technical,1,120,2,122,model,0.3873589000004358
+0,750,I have a problem with login. Reference 569.,access,access,1,120,2,122,model,0.3407796999999846
+0,751,Please help with account. Reference 469.,access,access,1,118,2,120,model,0.32565230000000156
+0,752,Need assistance regarding refund. Reference 580. Unrelated: bug.,billing,billing,1,123,2,125,model,0.4291136000001643
+0,753,I have a problem with account. Reference 517.,access,access,1,120,2,122,model,0.4207870999998704
+0,754,Could you check parcel. Reference 479.,delivery,delivery,1,118,2,120,model,0.3350521000002118
+0,755,Could you check payment. Reference 368.,billing,billing,1,118,2,120,model,0.346759099999872
+0,756,Could you check refund. Reference 452.,billing,billing,1,118,2,120,model,0.3446523000002344
+0,757,I have a problem with payment. Reference 296.,billing,billing,1,120,2,122,model,0.3996071999999913
+0,758,Could you check password. Reference 253.,access,access,1,118,2,120,model,0.3378106000000116
+0,759,Could you check password. Reference 253.,access,access,1,118,2,120,model,0.14777850000064063
+0,760,Could you check bug. Reference 126.,technical,technical,1,118,2,120,model,0.37898049999967043
+0,761,Could you check login. Reference 149.,access,access,1,118,2,120,model,0.3378826999996818
+0,762,Need assistance regarding parcel. Reference 663.,delivery,delivery,1,118,2,120,model,0.3409898999998404
+0,763,Could you check refund. Reference 340. Unrelated: bug.,billing,billing,1,123,2,125,model,0.45493380000061734
+0,764,I have a problem with bug. Reference 158.,technical,technical,1,120,2,122,model,0.4134483999996519
+0,765,I have a problem with invoice. Reference 96.,billing,billing,1,119,2,121,model,0.3479492999995273
+0,766,I have a problem with bug. Reference 54.,technical,technical,1,119,2,121,model,0.32468510000035167
+0,767,Please help with shipment. Reference 591.,delivery,delivery,1,118,2,120,model,0.35653760000059265
+0,768,I have a problem with bug. Reference 70. Unrelated: refund.,technical,technical,1,124,2,126,model,0.47979770000074495
+0,769,Please help with parcel. Reference 539.,delivery,delivery,1,118,2,120,model,0.3435317000003124
+0,770,Could you check payment. Reference 584.,billing,billing,1,118,2,120,model,0.38228260000050795
+0,771,I have a problem with bug. Reference 618.,technical,technical,1,120,2,122,model,0.4354737000003297
+0,772,I have a problem with crash. Reference 26.,technical,technical,1,119,2,121,model,0.33030929999949876
+0,773,I have a problem with parcel. Reference 235.,delivery,delivery,1,120,2,122,model,0.3658477999997558
+0,774,Please help with refund. Reference 536.,billing,billing,1,118,2,120,model,0.345641799999612
+0,775,Please help with parcel. Reference 91.,delivery,delivery,1,117,2,119,model,0.35146919999988313
+0,776,Please help with tracking. Reference 263.,delivery,delivery,1,118,2,120,model,0.37615980000009586
+0,777,Please help with account. Reference 113.,access,access,1,118,2,120,model,0.37663939999947615
+0,778,Please help with account. Reference 581.,access,access,1,118,2,120,model,0.3243197000001601
+0,779,Please help with parcel. Reference 539.,delivery,delivery,1,118,2,120,model,0.3729232999994565
+0,780,I have a problem with bug. Reference 566.,technical,technical,1,120,2,122,model,0.4443767000002481
+0,781,I have a problem with shipment. Reference 115.,delivery,delivery,1,120,2,122,model,0.37267309999970166
+0,782,Please help with bug. Reference 306.,technical,technical,1,118,2,120,model,0.35758269999951153
+0,783,Please help with tracking. Reference 287.,delivery,delivery,1,118,2,120,model,0.3839966999994431
+0,784,Please help with account. Reference 473.,access,access,1,118,2,120,model,0.3729327999999441
+0,785,Need assistance regarding crash. Reference 166.,technical,technical,1,118,2,120,model,0.36249839999982214
+0,786,Could you check crash. Reference 310. Unrelated: refund.,technical,technical,1,123,2,125,model,0.4779172999997172
+0,787,Please help with shipment. Reference 199.,delivery,delivery,1,118,2,120,model,0.37162179999995715
+0,788,Could you check tracking. Reference 523.,delivery,delivery,1,118,2,120,model,0.3732184000000416
+0,789,I have a problem with bug. Reference 314.,technical,technical,1,120,2,122,model,0.45328089999929944
+0,790,Need assistance regarding login. Reference 373.,access,access,1,118,2,120,model,0.3875122999997984
+0,791,Need assistance regarding invoice. Reference 216.,billing,billing,1,118,2,120,model,0.38333179999972344
+0,792,I have a problem with bug. Reference 566.,technical,technical,1,120,2,122,model,0.5129584000005707
+0,793,Could you check refund. Reference 328.,billing,billing,1,118,2,120,model,0.44742929999938497
+0,794,Could you check payment. Reference 584.,billing,billing,1,118,2,120,model,0.4538737000002584
+0,795,I have a problem with password. Reference 257.,access,access,1,120,2,122,model,0.5378991999996288
+0,796,Need assistance regarding error. Reference 662.,technical,technical,1,118,2,120,model,0.43980760000067676
+0,797,Need assistance regarding password. Reference 689.,access,access,1,118,2,120,model,0.47901790000014444
+0,798,Please help with tracking. Reference 323.,delivery,delivery,1,118,2,120,model,0.433201600000757
+0,799,I have a problem with login. Reference 197.,access,access,1,120,2,122,model,0.5487275000004956
+0,800,Please help with tracking. Reference 267.,delivery,delivery,1,118,2,120,model,0.5308164999996734
+0,801,I have a problem with password. Reference 369.,access,access,1,120,2,122,model,0.6639797999996517
+0,802,Please help with invoice. Reference 676.,billing,billing,1,118,2,120,model,0.5574365000002217
+0,803,Please help with parcel. Reference 571.,delivery,delivery,1,118,2,120,model,0.5014721999996254
+0,804,Need assistance regarding invoice. Reference 560. Unrelated: account.,billing,billing,1,123,2,125,model,0.5800432000005458
+0,805,I have a problem with invoice. Reference 96.,billing,billing,1,119,2,121,model,0.5121057000005749
+0,806,I have a problem with tracking. Reference 175.,delivery,delivery,1,120,2,122,model,0.43501909999940835
+0,807,Need assistance regarding payment. Reference 448.,billing,billing,1,118,2,120,model,0.42301640000005136
+0,808,Could you check parcel. Reference 611.,delivery,delivery,1,118,2,120,model,0.4797918000003847
+0,809,I have a problem with refund. Reference 388.,billing,billing,1,120,2,122,model,0.5601758000002519
+0,810,Please help with shipment. Reference 71.,delivery,delivery,1,117,2,119,model,0.5228850000003149
+0,811,Could you check invoice. Reference 592.,billing,billing,1,118,2,120,model,0.47209440000006
+0,812,Need assistance regarding tracking. Reference 595.,delivery,delivery,1,118,2,120,model,0.4562772999997833
+0,813,Please help with shipment. Reference 199.,delivery,delivery,1,118,2,120,model,0.4589944999997897
+0,814,Could you check bug. Reference 534.,technical,technical,1,118,2,120,model,0.5112587000003259
+0,815,I have a problem with crash. Reference 190. Unrelated: payment.,technical,technical,1,125,2,127,model,0.6781591999997545
+0,816,Need assistance regarding login. Reference 633.,access,access,1,118,2,120,model,0.48145260000001144
+0,817,Please help with parcel. Reference 103.,delivery,delivery,1,118,2,120,model,0.48051659999964613
+0,818,Please help with bug. Reference 306.,technical,technical,1,118,2,120,model,0.5191085999995266
+0,819,Need assistance regarding error. Reference 662.,technical,technical,1,118,2,120,model,0.5365530999997645
+0,820,Please help with shipment. Reference 155.,delivery,delivery,1,118,2,120,model,0.5132304999997359
+0,821,I have a problem with tracking. Reference 315.,delivery,delivery,1,120,2,122,model,0.6514090999999098
+0,822,Need assistance regarding invoice. Reference 244.,billing,billing,1,118,2,120,model,0.5562192999996114
+0,823,Could you check crash. Reference 18.,technical,technical,1,117,2,119,model,0.6235624000000826
+0,824,Could you check login. Reference 37.,access,access,1,117,2,119,model,0.5434869999999137
+0,825,I have a problem with tracking. Reference 351.,delivery,delivery,1,120,2,122,model,0.6812436999998681
+0,826,Could you check password. Reference 165.,access,access,1,118,2,120,model,0.5753060000006371
+0,827,Could you check invoice. Reference 696.,billing,billing,1,118,2,120,model,0.5686372000000119
+0,828,Need assistance regarding bug. Reference 262.,technical,technical,1,118,2,120,model,0.5793725000003178
+0,829,Could you check tracking. Reference 19.,delivery,delivery,1,117,2,119,model,0.7187993999996252
+0,830,I have a problem with tracking. Reference 651.,delivery,delivery,1,120,2,122,model,0.7621850999994422
+0,831,Need assistance regarding tracking. Reference 587.,delivery,delivery,1,118,2,120,model,0.617181999999957
+0,832,Need assistance regarding bug. Reference 454.,technical,technical,1,118,2,120,model,0.700985600000422
+0,833,Need assistance regarding password. Reference 553.,access,access,1,118,2,120,model,0.6473237000000154
+0,834,I have a problem with invoice. Reference 96.,billing,billing,1,119,2,121,model,0.7430320999992546
+0,835,Need assistance regarding payment. Reference 200. Unrelated: bug.,billing,billing,1,123,2,125,model,0.9419197000006534
+0,836,Need assistance regarding refund. Reference 580. Unrelated: bug.,billing,billing,1,123,2,125,model,0.9060035000002244
+0,837,Need assistance regarding shipment. Reference 487.,delivery,delivery,1,118,2,120,model,0.7901600000004692
+0,838,Need assistance regarding account. Reference 97.,access,access,1,117,2,119,model,0.8121766000003845
+0,839,Could you check login. Reference 493.,access,access,1,118,2,120,model,0.8358141999997315
+0,840,I have a problem with bug. Reference 314.,technical,technical,1,120,2,122,model,1.0110852999996496
+0,841,Please help with parcel. Reference 3.,delivery,delivery,1,116,2,118,model,0.9169994000003499
+0,842,Need assistance regarding parcel. Reference 55.,delivery,delivery,1,117,2,119,model,0.9160627000001114
+0,843,I have a problem with parcel. Reference 179.,delivery,delivery,1,120,2,122,model,0.9312027999994825
+0,844,Could you check payment. Reference 584.,billing,billing,1,118,2,120,model,0.7570722000000387
+0,845,Could you check invoice. Reference 384.,billing,billing,1,118,2,120,model,0.9063738999993802
+0,846,I have a problem with login. Reference 509.,access,access,1,120,2,122,model,1.374811900000168
+0,847,I have a problem with password. Reference 369.,access,access,1,120,2,122,model,1.199643400000241
+0,848,Please help with account. Reference 77.,access,access,1,117,2,119,model,1.1057823999999528
+0,849,Need assistance regarding login. Reference 201.,access,access,1,118,2,120,model,0.9066574999997101
+0,850,Please help with bug. Reference 210. Unrelated: tracking.,technical,technical,1,123,2,125,model,1.0403275999997277
+0,851,Please help with account. Reference 33.,access,access,1,117,2,119,model,0.7258153000002494
+0,852,I have a problem with account. Reference 293.,access,access,1,120,2,122,model,0.7888575999995737
+0,853,Please help with tracking. Reference 555.,delivery,delivery,1,118,2,120,model,0.6191251000000193
+0,854,Could you check parcel. Reference 319.,delivery,delivery,1,118,2,120,model,0.6052778000002945
+0,855,Please help with account. Reference 77.,access,access,1,117,2,119,model,0.7216425999995408
+0,856,Need assistance regarding login. Reference 633.,access,access,1,118,2,120,model,0.6427630999996836
+0,857,Please help with account. Reference 417.,access,access,1,118,2,120,model,0.6108166000003621
+0,858,Could you check parcel. Reference 11.,delivery,delivery,1,117,2,119,model,0.8357009000001199
+0,859,Could you check payment. Reference 360. Unrelated: error.,billing,billing,1,123,2,125,model,0.747247199999947
+0,860,Please help with password. Reference 169.,access,access,1,118,2,120,model,0.6276923000004899
+0,861,Please help with invoice. Reference 100. Unrelated: tracking.,billing,billing,1,123,2,125,model,0.740628800000195
+0,862,Could you check invoice. Reference 300. Unrelated: account.,billing,billing,1,123,2,125,model,0.8244645000004311
+0,863,Please help with crash. Reference 430. Unrelated: parcel.,technical,technical,1,123,2,125,model,0.7827818999994633
+0,864,Please help with payment. Reference 168.,billing,billing,1,118,2,120,model,0.6239611000000878
+0,865,I have a problem with shipment. Reference 291.,delivery,delivery,1,120,2,122,model,0.7004509000007602
+0,866,I have a problem with login. Reference 465.,access,access,1,120,2,122,model,0.6323080000001937
+0,867,Could you check parcel. Reference 59.,delivery,delivery,1,117,2,119,model,0.694117300000471
+0,868,I have a problem with crash. Reference 682.,technical,technical,1,120,2,122,model,0.7407573000000411
+0,869,I have a problem with shipment. Reference 47.,delivery,delivery,1,119,2,121,model,0.6050230999999258
+0,870,Could you check payment. Reference 368.,billing,billing,1,118,2,120,model,0.5952526999999463
+0,871,Please help with tracking. Reference 355.,delivery,delivery,1,118,2,120,model,0.5892893000000186
+0,872,Could you check tracking. Reference 691.,delivery,delivery,1,118,2,120,model,0.6167047999997521
+0,873,I have a problem with shipment. Reference 387.,delivery,delivery,1,120,2,122,model,0.7054165000008652
+0,874,Could you check login. Reference 273.,access,access,1,118,2,120,model,0.6251578000001246
+0,875,Please help with account. Reference 329.,access,access,1,118,2,120,model,0.5857021000001623
+0,876,Could you check refund. Reference 444.,billing,billing,1,118,2,120,model,0.6103259999999864
+0,877,Need assistance regarding error. Reference 686.,technical,technical,1,118,2,120,model,0.6153721000000587
+0,878,Please help with account. Reference 177.,access,access,1,118,2,120,model,0.6196337000001222
+0,879,Could you check parcel. Reference 11.,delivery,delivery,1,117,2,119,model,0.6913881999998921
+0,880,Could you check tracking. Reference 551.,delivery,delivery,1,118,2,120,model,0.6121714999999313
+0,881,Need assistance regarding account. Reference 241.,access,access,1,118,2,120,model,0.6252484999995431
+0,882,Please help with account. Reference 513.,access,access,1,118,2,120,model,0.6248603000003641
+0,883,Need assistance regarding tracking. Reference 439.,delivery,delivery,1,118,2,120,model,0.6266133999997692
+0,884,Need assistance regarding payment. Reference 540. Unrelated: tracking.,billing,billing,1,123,2,125,model,0.7403982999994696
+0,885,Please help with bug. Reference 514.,technical,technical,1,118,2,120,model,0.6199851999999737
+0,886,I have a problem with invoice. Reference 232.,billing,billing,1,120,2,122,model,0.733985699999721
+0,887,I have a problem with tracking. Reference 31.,delivery,delivery,1,119,2,121,model,0.6212734000000637
+0,888,Need assistance regarding bug. Reference 382.,technical,technical,1,118,2,120,model,0.6221089000000575
+0,889,I have a problem with login. Reference 569.,access,access,1,120,2,122,model,0.7372242999999798
+0,890,Need assistance regarding error. Reference 122.,technical,technical,1,118,2,120,model,0.8109157999997478
+0,891,Please help with password. Reference 545.,access,access,1,118,2,120,model,0.7444638999995732
+0,892,Need assistance regarding password. Reference 325.,access,access,1,118,2,120,model,0.6143554000000222
+0,893,I have a problem with crash. Reference 486.,technical,technical,1,120,2,122,model,0.7630250000001979
+0,894,I have a problem with crash. Reference 442.,technical,technical,1,120,2,122,model,0.5688822000001892
+0,895,Please help with invoice. Reference 568.,billing,billing,1,118,2,120,model,0.7276976999992257
+0,896,Need assistance regarding invoice. Reference 44.,billing,billing,1,117,2,119,model,0.8660684000005858
+0,897,Please help with shipment. Reference 543.,delivery,delivery,1,118,2,120,model,0.7104224000004251
+0,898,I have a problem with refund. Reference 320. Unrelated: login.,billing,billing,1,125,2,127,model,1.0562843000006978
+0,899,Need assistance regarding account. Reference 205.,access,access,1,118,2,120,model,0.700224100000014
+0,900,Could you check error. Reference 30. Unrelated: refund.,technical,technical,1,122,2,124,model,0.9324476000001596
+0,901,Could you check parcel. Reference 139.,delivery,delivery,1,118,2,120,model,0.7362231000006432
+0,902,Could you check login. Reference 29.,access,access,1,117,2,119,model,0.7503602999995564
+0,903,Could you check login. Reference 653.,access,access,1,118,2,120,model,0.584507599999597
+0,904,Could you check payment. Reference 360. Unrelated: error.,billing,billing,1,123,2,125,model,0.8083466999996745
+0,905,Please help with payment. Reference 692.,billing,billing,1,118,2,120,model,0.6222144999992452
+0,906,Please help with invoice. Reference 380. Unrelated: password.,billing,billing,1,123,2,125,model,0.7139744999994946
+0,907,Please help with account. Reference 177.,access,access,1,118,2,120,model,0.6414395000001605
+0,908,Need assistance regarding shipment. Reference 527.,delivery,delivery,1,118,2,120,model,0.6150984000005337
+0,909,Please help with login. Reference 133.,access,access,1,118,2,120,model,0.5983669000006557
+0,910,Could you check login. Reference 249.,access,access,1,118,2,120,model,0.6061674000002313
+0,911,I have a problem with crash. Reference 546.,technical,technical,1,120,2,122,model,0.7136211999995794
+0,912,Please help with crash. Reference 606.,technical,technical,1,118,2,120,model,0.614909500000067
+0,913,I have a problem with invoice. Reference 232.,billing,billing,1,120,2,122,model,0.7940645999997287
+0,914,Please help with shipment. Reference 87.,delivery,delivery,1,117,2,119,model,0.9612039000003278
+0,915,I have a problem with password. Reference 257.,access,access,1,120,2,122,model,0.7664554000002681
+0,916,I have a problem with error. Reference 622.,technical,technical,1,120,2,122,model,0.6592707999998311
+0,917,I have a problem with invoice. Reference 520. Unrelated: account.,billing,billing,1,125,2,127,model,0.7819890000000669
+0,918,Could you check error. Reference 626.,technical,technical,1,118,2,120,model,0.6137320999996518
+0,919,I have a problem with bug. Reference 270. Unrelated: password.,technical,technical,1,125,2,127,model,0.8501007000004392
+0,920,Could you check password. Reference 681.,access,access,1,118,2,120,model,0.614802599999166
+0,921,I have a problem with parcel. Reference 347.,delivery,delivery,1,120,2,122,model,0.7239902000001166
+0,922,I have a problem with invoice. Reference 348.,billing,billing,1,120,2,122,model,0.5909611999995832
+0,923,Need assistance regarding parcel. Reference 647.,delivery,delivery,1,118,2,120,model,0.6130740999997215
+0,924,Need assistance regarding tracking. Reference 363.,delivery,delivery,1,118,2,120,model,0.6189248000000589
+0,925,Need assistance regarding invoice. Reference 560. Unrelated: account.,billing,billing,1,123,2,125,model,0.7512969000008525
+0,926,Need assistance regarding payment. Reference 508.,billing,billing,1,118,2,120,model,0.6506439999993745
+0,927,Need assistance regarding parcel. Reference 55.,delivery,delivery,1,117,2,119,model,0.5875126999999338
+0,928,Need assistance regarding password. Reference 421.,access,access,1,118,2,120,model,0.6335010000002512
+0,929,I have a problem with shipment. Reference 575.,delivery,delivery,1,120,2,122,model,0.7250561000000744
+0,930,Need assistance regarding login. Reference 381.,access,access,1,118,2,120,model,0.6238737999992736
+0,931,I have a problem with refund. Reference 224.,billing,billing,1,120,2,122,model,0.72450630000003
+0,932,Please help with payment. Reference 56.,billing,billing,1,117,2,119,model,0.704023899999811
+0,933,Need assistance regarding crash. Reference 462.,technical,technical,1,118,2,120,model,0.7000171999998201
+0,934,Could you check bug. Reference 214.,technical,technical,1,118,2,120,model,0.6539117000002079
+0,935,Need assistance regarding password. Reference 421.,access,access,1,118,2,120,model,0.6716749999995955
+0,936,I have a problem with error. Reference 298.,technical,technical,1,120,2,122,model,0.7950003999994806
+0,937,Need assistance regarding error. Reference 482.,technical,technical,1,118,2,120,model,0.6049855000001116
+0,938,Need assistance regarding error. Reference 246.,technical,technical,1,118,2,120,model,0.5817963999998028
+0,939,Could you check login. Reference 29.,access,access,1,117,2,119,model,0.6993686999994679
+0,940,Could you check account. Reference 609.,access,access,1,118,2,120,model,0.628494800000226
+0,941,Need assistance regarding error. Reference 246.,technical,technical,1,118,2,120,model,0.6299975000001723
+0,942,Please help with bug. Reference 698.,technical,technical,1,118,2,120,model,0.6203084999997373
+0,943,Could you check refund. Reference 192.,billing,billing,1,118,2,120,model,0.6624037000001408
+0,944,Need assistance regarding error. Reference 686.,technical,technical,1,118,2,120,model,0.6289403999999195
+0,945,Need assistance regarding parcel. Reference 663.,delivery,delivery,1,118,2,120,model,0.6545016999998552
+0,946,Please help with invoice. Reference 52.,billing,billing,1,117,2,119,model,0.6882322999999815
+0,947,Could you check crash. Reference 446.,technical,technical,1,118,2,120,model,0.7200959000001603
+0,948,Could you check crash. Reference 254.,technical,technical,1,118,2,120,model,0.631913600000189
+0,949,Need assistance regarding invoice. Reference 560. Unrelated: account.,billing,billing,1,123,2,125,model,0.9601994000004197
+0,950,Please help with shipment. Reference 475.,delivery,delivery,1,118,2,120,model,0.6159647999993467
+0,951,Please help with error. Reference 666.,technical,technical,1,118,2,120,model,0.6428212999999232
+0,952,I have a problem with tracking. Reference 99.,delivery,delivery,1,119,2,121,model,0.7850275000000693
+0,953,Need assistance regarding account. Reference 425.,access,access,1,118,2,120,model,0.6522790999997596
+0,954,I have a problem with crash. Reference 546.,technical,technical,1,120,2,122,model,0.7208261000005223
+0,955,I have a problem with payment. Reference 24.,billing,billing,1,119,2,121,model,0.5767035999997461
+0,956,I have a problem with shipment. Reference 47.,delivery,delivery,1,119,2,121,model,0.552818500000285
+0,957,Need assistance regarding refund. Reference 544.,billing,billing,1,118,2,120,model,0.5614899000001969
+0,958,Please help with payment. Reference 256.,billing,billing,1,118,2,120,model,0.5202443000007406
+0,959,Please help with tracking. Reference 267.,delivery,delivery,1,118,2,120,model,0.5451130999999805
+0,960,Need assistance regarding account. Reference 397.,access,access,1,118,2,120,model,0.4827049999994415
+0,961,Could you check shipment. Reference 423.,delivery,delivery,1,118,2,120,model,0.48888520000036806
+0,962,Please help with shipment. Reference 475.,delivery,delivery,1,118,2,120,model,0.4778863999999885
+0,963,Need assistance regarding payment. Reference 664.,billing,billing,1,118,2,120,model,0.4956895000004806
+0,964,I have a problem with payment. Reference 260. Unrelated: login.,billing,billing,1,125,2,127,model,0.6514930000003005
+0,965,Could you check bug. Reference 534.,technical,technical,1,118,2,120,model,0.46405480000066746
+0,966,Could you check login. Reference 401.,access,access,1,118,2,120,model,0.4694067000000359
+0,967,Need assistance regarding crash. Reference 370. Unrelated: parcel.,technical,technical,1,123,2,125,model,0.6018403999996735
+0,968,Please help with error. Reference 278.,technical,technical,1,118,2,120,model,0.47869730000002164
+0,969,Need assistance regarding bug. Reference 454.,technical,technical,1,118,2,120,model,0.4811595999999554
+0,970,Please help with error. Reference 174.,technical,technical,1,118,2,120,model,0.4852662000002965
+0,971,I have a problem with shipment. Reference 79.,delivery,delivery,1,119,2,121,model,0.5143733000004431
+0,972,Please help with bug. Reference 514.,technical,technical,1,118,2,120,model,0.47987079999984417
+0,973,Need assistance regarding account. Reference 349.,access,access,1,118,2,120,model,0.44108150000010937
+0,974,I have a problem with bug. Reference 270. Unrelated: password.,technical,technical,1,125,2,127,model,0.6181065999999191
+0,975,Could you check password. Reference 393.,access,access,1,118,2,120,model,0.4215974999997343
+0,976,I have a problem with tracking. Reference 183.,delivery,delivery,1,120,2,122,model,0.503193999999894
+0,977,Could you check bug. Reference 182.,technical,technical,1,118,2,120,model,0.3991882999998779
+0,978,Could you check refund. Reference 312.,billing,billing,1,118,2,120,model,0.4432864000000336
+0,979,Please help with login. Reference 697.,access,access,1,118,2,120,model,0.3945272000000841
+0,980,Please help with shipment. Reference 199.,delivery,delivery,1,118,2,120,model,0.3993832999994993
+0,981,Need assistance regarding account. Reference 641.,access,access,1,118,2,120,model,0.39559470000040164
+0,982,Could you check tracking. Reference 343.,delivery,delivery,1,118,2,120,model,0.4715465999997832
+0,983,Need assistance regarding login. Reference 85.,access,access,1,117,2,119,model,0.5271634000000631
+0,984,Please help with invoice. Reference 596.,billing,billing,1,118,2,120,model,0.5588254000003872
+0,985,Could you check payment. Reference 316.,billing,billing,1,118,2,120,model,0.5955701000002591
+0,986,Need assistance regarding password. Reference 629.,access,access,1,118,2,120,model,0.6362425999996049
+0,987,Please help with tracking. Reference 311.,delivery,delivery,1,118,2,120,model,0.7624433999999383
+0,988,Could you check password. Reference 61.,access,access,1,117,2,119,model,0.7440425000004325
+0,989,Please help with account. Reference 477.,access,access,1,118,2,120,model,0.547912300000462
+0,990,Please help with shipment. Reference 591.,delivery,delivery,1,118,2,120,model,0.6036688999993203
+0,991,Need assistance regarding tracking. Reference 223.,delivery,delivery,1,118,2,120,model,0.598645299999589
+0,992,Need assistance regarding shipment. Reference 243.,delivery,delivery,1,118,2,120,model,0.6608548999993218
+0,993,Need assistance regarding login. Reference 45.,access,access,1,117,2,119,model,0.6461589000000458
+0,994,I have a problem with shipment. Reference 379.,delivery,delivery,1,120,2,122,model,0.6408810000002632
+0,995,Please help with tracking. Reference 623.,delivery,delivery,1,118,2,120,model,0.41470960000060586
+0,996,Need assistance regarding tracking. Reference 595.,delivery,delivery,1,118,2,120,model,0.36166529999991326
+0,997,Could you check bug. Reference 498.,technical,technical,1,118,2,120,model,0.3583688999997321
+0,998,I have a problem with password. Reference 649.,access,access,1,120,2,122,model,0.6126412999992681
+0,999,Could you check crash. Reference 446.,technical,technical,1,118,2,120,model,0.5091788999998244
+0,1000,Please help with tracking. Reference 555.,delivery,delivery,1,118,2,120,model,0.4659805999999662

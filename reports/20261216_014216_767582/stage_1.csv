@@ -1,0 +1,21 @@
+stage,id,ticket,expected,predicted,correct,input_tokens,output_tokens,total_tokens,route,elapsed_seconds
+1,1,Please help with account. Reference 413.,access,invalid,0,83,2,85,model,0.7564622999998392
+1,2,Please help with login. Reference 389.,access,access,1,83,2,85,model,0.2813223000002836
+1,3,Please help with refund. Reference 204.,billing,billing,1,83,2,85,model,0.2608007999997426
+1,4,Could you check login. Reference 613.,access,access,1,83,2,85,model,0.26352220000080706
+1,5,I have a problem with tracking. Reference 183.,delivery,delivery,1,85,2,87,model,0.34913289999985864
+1,6,I have a problem with parcel. Reference 235.,delivery,delivery,1,85,2,87,model,0.2927527000001646
+1,7,Could you check crash. Reference 254.,technical,technical,1,83,2,85,model,0.30465109999931883
+1,8,Please help with payment. Reference 136.,billing,billing,1,83,2,85,model,0.26403660000050877
+1,9,Please help with refund. Reference 88.,billing,billing,1,82,2,84,model,0.2526348000001235
+1,10,I have a problem with password. Reference 257.,access,invalid,0,85,6,91,model,0.48972279999998136
+1,11,Please help with invoice. Reference 392.,billing,billing,1,83,2,85,model,0.25527380000039557
+1,12,Please help with shipment. Reference 543.,delivery,delivery,1,83,2,85,model,0.27828039999985776
+1,13,Could you check tracking. Reference 551.,delivery,delivery,1,83,2,85,model,0.26490060000014637
+1,14,Please help with parcel. Reference 91.,delivery,delivery,1,82,2,84,model,0.3072322999996686
+1,15,Please help with parcel. Reference 91.,delivery,delivery,1,82,2,84,model,0.11398900000040157
+1,16,Could you check crash. Reference 254.,technical,technical,1,83,2,85,model,0.2709758000000875
+1,17,I have a problem with parcel. Reference 235.,delivery,delivery,1,85,2,87,model,0.3034772000000885
+1,18,Please help with refund. Reference 88.,billing,billing,1,82,2,84,model,0.29218070000024454
+1,19,Could you check login. Reference 613.,access,access,1,83,2,85,model,0.25146609999956127
+1,20,Could you check tracking. Reference 551.,delivery,delivery,1,83,2,85,model,0.24893020000035904

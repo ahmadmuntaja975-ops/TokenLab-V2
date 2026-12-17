@@ -1,0 +1,5 @@
+stage,configuration,requests,tokens,input_tokens,output_tokens,accuracy,correct_requests,model_calls,cache_hits,rule_matches,invalid_predictions,elapsed_seconds,cost_usd,token_reduction_percent,quality_change_pp,quality_threshold_passed
+0,Baseline,1000,120822,118822,2000,99.9,999,1000,0,0,0,529.9461952000001,,0.0,0.0,True
+1,Prompt Shortening,1000,85944,83822,2122,86.9,869,1000,0,0,131,551.3089608999999,,28.86725927397328,-13.0,False
+2,Exact-Match Caching,1000,63955,62352,1603,87.3,873,744,256,0,127,532.9139231999998,,47.06675936501631,-12.600000000000009,False
+3,Rule-Based Routing,1000,33580,32793,787,98.9,989,389,296,315,11,337.4837619,,72.20704838522785,-1.0,True

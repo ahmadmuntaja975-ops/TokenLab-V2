@@ -1,0 +1,21 @@
+stage,id,ticket,expected,predicted,correct,input_tokens,output_tokens,total_tokens,route,elapsed_seconds
+2,1,Please help with account. Reference 413.,access,invalid,0,83,2,85,model,0.2889484999996057
+2,2,Please help with login. Reference 389.,access,access,1,83,2,85,model,0.2914834000002884
+2,3,Please help with refund. Reference 204.,billing,billing,1,83,2,85,model,0.28726629999982833
+2,4,Could you check login. Reference 613.,access,access,1,83,2,85,model,0.25988820000020496
+2,5,I have a problem with tracking. Reference 183.,delivery,delivery,1,85,2,87,model,0.33984439999949245
+2,6,I have a problem with parcel. Reference 235.,delivery,delivery,1,85,2,87,model,0.2524778000006336
+2,7,Could you check crash. Reference 254.,technical,technical,1,83,2,85,model,0.281125599999541
+2,8,Please help with payment. Reference 136.,billing,billing,1,83,2,85,model,0.3144569000005504
+2,9,Please help with refund. Reference 88.,billing,billing,1,82,2,84,model,0.2952365999999529
+2,10,I have a problem with password. Reference 257.,access,invalid,0,85,6,91,model,0.565994800000226
+2,11,Please help with invoice. Reference 392.,billing,billing,1,83,2,85,model,0.292023999999401
+2,12,Please help with shipment. Reference 543.,delivery,delivery,1,83,2,85,model,0.269139200000609
+2,13,Could you check tracking. Reference 551.,delivery,delivery,1,83,2,85,model,0.24977930000022752
+2,14,Please help with parcel. Reference 91.,delivery,delivery,1,82,2,84,model,0.3235567000001538
+2,15,Please help with parcel. Reference 91.,delivery,delivery,1,0,0,0,cache,7.999997251317836e-07
+2,16,Could you check crash. Reference 254.,technical,technical,1,0,0,0,cache,1.499999598308932e-06
+2,17,I have a problem with parcel. Reference 235.,delivery,delivery,1,0,0,0,cache,3.0000046535860747e-07
+2,18,Please help with refund. Reference 88.,billing,billing,1,0,0,0,cache,5.000001692678779e-07
+2,19,Could you check login. Reference 613.,access,access,1,0,0,0,cache,3.0000046535860747e-07
+2,20,Could you check tracking. Reference 551.,delivery,delivery,1,0,0,0,cache,3.0000046535860747e-07
